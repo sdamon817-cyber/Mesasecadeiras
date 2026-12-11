@@ -18,7 +18,10 @@
   "texto": "Seu fim de semana pode valer mais.",
   "duracao": 1.94,
   "origem": "b01",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "reel-comece-pequeno (12/12)"
+  ]
  },
  "G04": {
   "arquivo": "blocos/G04.mp3",
@@ -67,7 +70,10 @@
   "texto": "Antes de desistir da renda extra, vê isso.",
   "duracao": 2.32,
   "origem": "b01",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "reel-comece-pequeno (12/12)"
+  ]
  },
  "G11": {
   "arquivo": "blocos/G11.mp3",
@@ -193,7 +199,10 @@
   "texto": "Aprenda do zero ao primeiro aluguel. Link na bio!",
   "duracao": 3.55,
   "origem": "b05",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "reel-comece-pequeno (12/12)"
+  ]
  },
  "R01": {
   "arquivo": "blocos/R01.mp3",
@@ -263,7 +272,10 @@
   "texto": "Episódio sete. Sem dinheiro pra doze jogos? Comece com seis e reinvista. No começo, o cliente busca com desconto. Começar pequeno também é começar. Link na bio!",
   "duracao": 9.49,
   "origem": "p05",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "reel-comece-pequeno (12/12)"
+  ]
  },
  "R14": {
   "arquivo": "blocos/R14.mp3",
@@ -305,7 +317,10 @@
   "texto": "Você não precisa começar com cem cadeiras. Comece com seis jogos e vá reinvestindo. É o jeito mais seguro de aprender. Passo a passo no Método Mesa Alugada!",
   "duracao": 9.05,
   "origem": "p07",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "reel-comece-pequeno (12/12)"
+  ]
  },
  "R20": {
   "arquivo": "blocos/R20.mp3",
