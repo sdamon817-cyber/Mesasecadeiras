@@ -2,7 +2,7 @@
 
 ## Sonsa, mas nem tanto
 1. POV: eu fingindo que não entendi a indireta que eu mesma mandei
-2. Eu sou inocente. Só sei de tudo.
+2. [USADA 11/12] Eu sou inocente. Só sei de tudo.
 3. POV: ele achou que eu era boba. Eu deixei ele achar.
 4. Não sei de nada… mas sei onde você tava ontem.
 5. POV: eu perguntando "que horas você chegou?" já sabendo a resposta
@@ -11,7 +11,7 @@
 8. POV: eu fazendo cara de santa com o histórico que eu tenho
 
 ## Duplo sentido e malícia
-9. POV: ele disse "tamanho não importa" e eu ri de nervoso
+9. [USADA 11/12] POV: ele disse "tamanho não importa" e eu ri de nervoso
 10. Eu gosto de coisa grande. Copo de açaí, gente. Que mente suja.
 11. POV: ele perguntou se eu prefiro devagar ou rápido… e era sobre a internet
 12. Não sou difícil. Só não abro pra qualquer um. A porta, né.
@@ -19,7 +19,7 @@
 14. POV: quando ele diz "cabe mais uma?" e era sobre a pizza
 15. Comigo é assim: começou, termina. A série, gente.
 16. POV: ele pediu pra eu "aguentar firme" e era o carro empurrado
-17. Prefiro quem faz com calma. O café, óbvio.
+17. [USADA 11/12] Prefiro quem faz com calma. O café, óbvio.
 
 ## Deboche com homens
 18. Homem que tem 3 contatinhos e acha que eu não sei: fofo.
@@ -47,7 +47,7 @@
 36. Hoje eu tô pra conversa… ou não.
 37. Se for pra me olhar assim, chega mais perto.
 38. POV: eu fingindo que a roupa foi sem querer
-39. Não provoco ninguém. Só existo.
+39. [USADA 11/12] Não provoco ninguém. Só existo.
 40. Quem aguenta meu jeito ganha o resto.
 41. POV: ele achou que ia me conquistar com "oi sumida"
 42. Sou calma. Até alguém me tirar do sério… de um jeito bom.
