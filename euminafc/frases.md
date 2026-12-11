@@ -24,13 +24,13 @@
 ## Deboche com homens
 18. Homem que tem 3 contatinhos e acha que eu não sei: fofo.
 19. POV: ele postou "foco nos estudos" e tá online até 3h
-20. Ele: "você é diferente". Eu: das outras 12, né?
+20. [USADA 11/12] Ele: "você é diferente". Eu: das outras 12, né?
 21. Homem convencido é igual GPS sem sinal: se acha, mas tá perdido.
 22. POV: ele me chamando de "minha vida" com a vida dividida em 4
 23. Ele disse que era "homem de uma mulher só". De cada vez, né.
 24. Se ele te chama de "linda" e manda áudio de 3 minutos pra outra… corre.
 25. POV: ele acha que me impressiona com carro financiado em 60x
-26. Ele jurou que tava dormindo. O status dele não.
+26. [USADA 11/12] Ele jurou que tava dormindo. O status dele não.
 
 ## Indiretas amorosas
 27. Não vou mandar mensagem. Mas vou postar um story bonita.
@@ -38,7 +38,7 @@
 29. Tô bem, obrigada. A playlist triste é só coincidência.
 30. Se você soubesse o que eu penso quando você me olha assim…
 31. POV: você voltando depois que eu já superei. Atrasou, amor.
-32. Eu não corro atrás. Eu espero sentada. De salto.
+32. [USADA 11/12] Eu não corro atrás. Eu espero sentada. De salto.
 33. Sumiu? Tranquilo. Eu também sei fazer mágica.
 34. POV: ele perguntando se eu sinto falta dele. Da paz eu sinto.
 
@@ -46,7 +46,7 @@
 35. POV: me chama que eu explico. Pessoalmente.
 36. Hoje eu tô pra conversa… ou não.
 37. Se for pra me olhar assim, chega mais perto.
-38. POV: eu fingindo que a roupa foi sem querer
+38. [USADA 11/12] POV: eu fingindo que a roupa foi sem querer
 39. [USADA 11/12] Não provoco ninguém. Só existo.
 40. Quem aguenta meu jeito ganha o resto.
 41. POV: ele achou que ia me conquistar com "oi sumida"
@@ -55,7 +55,7 @@
 ## Respostas inesperadas
 43. "Você namoraria comigo?" Namoraria. Com outro, mas namoraria.
 44. Ele: "pensando em você". Eu: "pensa mais baixo que tô ouvindo daqui".
-45. "Me dá uma chance?" Dou. De sair da minha vida.
+45. [USADA 11/12] "Me dá uma chance?" Dou. De sair da minha vida.
 46. Ele: "sou o homem da sua vida". Eu: "da minha vida passada, talvez".
 47. "Você é muito exigente." Não, amor. Você que é pouco.
 48. Ele: "tá com saudade?" Eu: "de quem mesmo?"

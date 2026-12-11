@@ -216,7 +216,10 @@
   "texto": "Você vê uma cadeira de plástico. Eu vejo um negócio. Toda festa precisa de mesa e cadeira. Por que não alugar você? Método Mesa Alugada, nove e noventa, link na bio!",
   "duracao": 10.22,
   "origem": "p01",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "reel-auto-R02 (11/12)"
+  ]
  },
  "R03": {
   "arquivo": "blocos/R03.mp3",
@@ -230,7 +233,10 @@
   "texto": "Episódio dois. Quanto cobrar? No exemplo do método, vinte reais por jogo e entrega de vinte a cinquenta reais. Pesquise três concorrentes antes. Salva esse vídeo!",
   "duracao": 9.74,
   "origem": "p02",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "reel-auto-R04 (11/12)"
+  ]
  },
  "R05": {
   "arquivo": "blocos/R05.mp3",
@@ -258,7 +264,10 @@
   "texto": "Não peça demissão pra começar um negócio. Continue no emprego e use o fim de semana pra estudar outra renda. Método Mesa Alugada, nove e noventa!",
   "duracao": 8.84,
   "origem": "p03",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "reel-auto-R08 (11/12)"
+  ]
  },
  "R12": {
   "arquivo": "blocos/R12.mp3",
@@ -289,14 +298,20 @@
   "texto": "Toda festa tem bolo, decoração e convidados. Mas ninguém senta no bolo. Mesa e cadeira todo mundo precisa e quase ninguém tem. Método Mesa Alugada, nove e noventa!",
   "duracao": 11.46,
   "origem": "p06",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "reel-auto-R15 (11/12)"
+  ]
  },
  "R16": {
   "arquivo": "blocos/R16.mp3",
   "texto": "Seu salário tem data pra acabar. Suas contas não. Estude uma segunda renda sem largar o emprego: aluguel de mesas e cadeiras. Método Mesa Alugada, link na bio!",
   "duracao": 11.11,
   "origem": "p06",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "reel-auto-R16 (11/12)"
+  ]
  },
  "R17": {
   "arquivo": "blocos/R17.mp3",
