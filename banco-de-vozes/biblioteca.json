@@ -28,7 +28,10 @@
   "texto": "Se o seu salário não fecha o mês, assiste isso.",
   "duracao": 2.54,
   "origem": "b01",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "tarde 12/12"
+  ]
  },
  "G05": {
   "arquivo": "blocos/G05.mp3",
@@ -101,7 +104,10 @@
   "texto": "Faça uma lista de vinte pessoas do bairro que fazem festa. Essa lista vira seus primeiros clientes.",
   "duracao": 6.56,
   "origem": "b02",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "tarde 12/12"
+  ]
  },
  "D03": {
   "arquivo": "blocos/D03.mp3",
@@ -178,7 +184,10 @@
   "texto": "Quer o caminho completo? Método Mesa Alugada, link na bio.",
   "duracao": 3.56,
   "origem": "b04",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "tarde 12/12"
+  ]
  },
  "C04": {
   "arquivo": "blocos/C04.mp3",
@@ -226,7 +235,10 @@
   "texto": "Acha que precisa de uma loja pra começar? Doze jogos de mesa cabem em dois a três metros quadrados. Uma garagem coberta resolve. Método Mesa Alugada, link na bio!",
   "duracao": 10.7,
   "origem": "p02",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "tarde 12/12"
+  ]
  },
  "R04": {
   "arquivo": "blocos/R04.mp3",
@@ -283,7 +295,10 @@
   "texto": "Quantas ideias de renda extra você já salvou e não começou? Siga um caminho organizado: nove etapas, do zero ao primeiro aluguel. Método Mesa Alugada, link na bio!",
   "duracao": 11.09,
   "origem": "p05",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "tarde 12/12"
+  ]
  },
  "R13": {
   "arquivo": "blocos/R13.mp3",
@@ -330,14 +345,20 @@
   "texto": "Tem uma garagem parada aí? Doze mesas e quarenta e oito cadeiras cabem num cantinho coberto. Esse espaço pode virar estoque. Método Mesa Alugada, link na bio!",
   "duracao": 10.65,
   "origem": "p06",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "tarde 12/12"
+  ]
  },
  "R18": {
   "arquivo": "blocos/R18.mp3",
   "texto": "Uma festa de quarenta e oito pessoas precisa de doze mesas e quarenta e oito cadeiras. Quase ninguém tem isso em casa. É aí que entra quem aluga. Link na bio!",
   "duracao": 8.54,
   "origem": "p07",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "tarde 12/12"
+  ]
  },
  "R19": {
   "arquivo": "blocos/R19.mp3",
@@ -357,6 +378,16 @@
   "usado": true,
   "usado_em": [
    "serie-mesa-alugada (12/12)"
+  ]
+ },
+ "X01": {
+  "arquivo": "blocos/X01.mp3",
+  "texto": "Se o seu salário não fecha o mês, assiste isso. Faça uma lista de vinte pessoas do bairro que fazem festa. Essa lista vira seus primeiros clientes. Quer o caminho completo? Método Mesa Alugada, link na bio.",
+  "duracao": 0,
+  "origem": "G04+D02+C03",
+  "usado": true,
+  "usado_em": [
+   "tarde 12/12"
   ]
  }
 }

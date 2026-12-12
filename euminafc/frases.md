@@ -6,7 +6,7 @@
 3. POV: ele achou que eu era boba. Eu deixei ele achar.
 4. Não sei de nada… mas sei onde você tava ontem.
 5. POV: eu perguntando "que horas você chegou?" já sabendo a resposta
-6. Sonsa não. Estrategista.
+6. Sonsa não. Estrategista. [USADA 12/12]
 7. [USADA 12/12] Eu? Ciúme? Imagina. Só vi a curtida das 2h47.
 8. POV: eu fazendo cara de santa com o histórico que eu tenho
 
@@ -34,7 +34,7 @@
 
 ## Indiretas amorosas
 27. Não vou mandar mensagem. Mas vou postar um story bonita.
-28. POV: eu ignorando você, mas vendo seu story primeiro
+28. POV: eu ignorando você, mas vendo seu story primeiro [USADA 12/12]
 29. Tô bem, obrigada. A playlist triste é só coincidência.
 30. [USADA 12/12] Se você soubesse o que eu penso quando você me olha assim…
 31. POV: você voltando depois que eu já superei. Atrasou, amor.
@@ -45,10 +45,10 @@
 ## Safadinha e provocativa
 35. POV: me chama que eu explico. Pessoalmente.
 36. [USADA 12/12] Hoje eu tô pra conversa… ou não.
-37. Se for pra me olhar assim, chega mais perto.
+37. Se for pra me olhar assim, chega mais perto. [USADA 12/12]
 38. [USADA 11/12] POV: eu fingindo que a roupa foi sem querer
 39. [USADA 11/12] Não provoco ninguém. Só existo.
-40. Quem aguenta meu jeito ganha o resto.
+40. Quem aguenta meu jeito ganha o resto. [USADA 12/12]
 41. POV: ele achou que ia me conquistar com "oi sumida"
 42. Sou calma. Até alguém me tirar do sério… de um jeito bom.
 
@@ -57,7 +57,7 @@
 44. Ele: "pensando em você". Eu: "pensa mais baixo que tô ouvindo daqui".
 45. [USADA 11/12] "Me dá uma chance?" Dou. De sair da minha vida.
 46. Ele: "sou o homem da sua vida". Eu: "da minha vida passada, talvez".
-47. "Você é muito exigente." Não, amor. Você que é pouco.
+47. "Você é muito exigente." Não, amor. Você que é pouco. [USADA 12/12]
 48. Ele: "tá com saudade?" Eu: "de quem mesmo?"
 49. [USADA 12/12] "Me desbloqueia?" Desbloqueio. O celular. Pra ver as horas.
 50. Ele: "você mudou". Eu: "de número também, inclusive".
