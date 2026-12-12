@@ -7,7 +7,7 @@
 4. Não sei de nada… mas sei onde você tava ontem.
 5. POV: eu perguntando "que horas você chegou?" já sabendo a resposta
 6. Sonsa não. Estrategista.
-7. Eu? Ciúme? Imagina. Só vi a curtida das 2h47.
+7. [USADA 12/12] Eu? Ciúme? Imagina. Só vi a curtida das 2h47.
 8. POV: eu fazendo cara de santa com o histórico que eu tenho
 
 ## Duplo sentido e malícia
@@ -27,7 +27,7 @@
 20. [USADA 11/12] Ele: "você é diferente". Eu: das outras 12, né?
 21. Homem convencido é igual GPS sem sinal: se acha, mas tá perdido.
 22. POV: ele me chamando de "minha vida" com a vida dividida em 4
-23. Ele disse que era "homem de uma mulher só". De cada vez, né.
+23. [USADA 12/12] Ele disse que era "homem de uma mulher só". De cada vez, né.
 24. Se ele te chama de "linda" e manda áudio de 3 minutos pra outra… corre.
 25. POV: ele acha que me impressiona com carro financiado em 60x
 26. [USADA 11/12] Ele jurou que tava dormindo. O status dele não.
@@ -36,7 +36,7 @@
 27. Não vou mandar mensagem. Mas vou postar um story bonita.
 28. POV: eu ignorando você, mas vendo seu story primeiro
 29. Tô bem, obrigada. A playlist triste é só coincidência.
-30. Se você soubesse o que eu penso quando você me olha assim…
+30. [USADA 12/12] Se você soubesse o que eu penso quando você me olha assim…
 31. POV: você voltando depois que eu já superei. Atrasou, amor.
 32. [USADA 11/12] Eu não corro atrás. Eu espero sentada. De salto.
 33. Sumiu? Tranquilo. Eu também sei fazer mágica.
@@ -44,7 +44,7 @@
 
 ## Safadinha e provocativa
 35. POV: me chama que eu explico. Pessoalmente.
-36. Hoje eu tô pra conversa… ou não.
+36. [USADA 12/12] Hoje eu tô pra conversa… ou não.
 37. Se for pra me olhar assim, chega mais perto.
 38. [USADA 11/12] POV: eu fingindo que a roupa foi sem querer
 39. [USADA 11/12] Não provoco ninguém. Só existo.
@@ -59,5 +59,5 @@
 46. Ele: "sou o homem da sua vida". Eu: "da minha vida passada, talvez".
 47. "Você é muito exigente." Não, amor. Você que é pouco.
 48. Ele: "tá com saudade?" Eu: "de quem mesmo?"
-49. "Me desbloqueia?" Desbloqueio. O celular. Pra ver as horas.
+49. [USADA 12/12] "Me desbloqueia?" Desbloqueio. O celular. Pra ver as horas.
 50. Ele: "você mudou". Eu: "de número também, inclusive".
