@@ -243,21 +243,30 @@
   "texto": "Episódio três. Numere as cadeiras embaixo do assento. Na volta da festa, você confere tudo em um minuto. Mais dicas no Método Mesa Alugada, link na bio!",
   "duracao": 9.8,
   "origem": "p02",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "serie-mesa-alugada (12/12)"
+  ]
  },
  "R06": {
   "arquivo": "blocos/R06.mp3",
   "texto": "Episódio quatro. Sem sinal, sem reserva. Cobre cinquenta por cento ao fechar e o resto na entrega. E faça contrato, pode ser pelo WhatsApp. Salva esse vídeo!",
   "duracao": 9.92,
   "origem": "p03",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "serie-mesa-alugada (12/12)"
+  ]
  },
  "R07": {
   "arquivo": "blocos/R07.mp3",
   "texto": "Episódio cinco. Seus primeiros clientes: famílias do bairro, confeiteiras, decoradoras, igrejas e salões. Escreva vinte nomes hoje. O resto tá no método, link na bio!",
   "duracao": 10.96,
   "origem": "p03",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "serie-mesa-alugada (12/12)"
+  ]
  },
  "R08": {
   "arquivo": "blocos/R08.mp3",
@@ -291,7 +300,10 @@
   "texto": "Episódio oito. Lave as cadeiras após cada festa com água, sabão neutro e pano macio. Nunca palha de aço. Seu estoque dura anos. Mais no Método Mesa Alugada!",
   "duracao": 10.54,
   "origem": "p05",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "serie-mesa-alugada (12/12)"
+  ]
  },
  "R15": {
   "arquivo": "blocos/R15.mp3",
@@ -342,6 +354,9 @@
   "texto": "Episódio nove. Quem aluga de você? Famílias, confeiteiras, decoradoras, igrejas, associações e bares em datas fortes. Cada um é um cliente em potencial. Salva esse vídeo!",
   "duracao": 10.45,
   "origem": "p07",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "serie-mesa-alugada (12/12)"
+  ]
  }
 }
