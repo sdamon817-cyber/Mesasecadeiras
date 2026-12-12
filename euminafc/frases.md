@@ -8,16 +8,16 @@
 5. POV: eu perguntando "que horas você chegou?" já sabendo a resposta
 6. Sonsa não. Estrategista. [USADA 12/12]
 7. [USADA 12/12] Eu? Ciúme? Imagina. Só vi a curtida das 2h47.
-8. POV: eu fazendo cara de santa com o histórico que eu tenho
+8. POV: eu fazendo cara de santa com o histórico que eu tenho [USADA 12-13/12]
 
 ## Duplo sentido e malícia
 9. [USADA 11/12] POV: ele disse "tamanho não importa" e eu ri de nervoso
-10. Eu gosto de coisa grande. Copo de açaí, gente. Que mente suja.
-11. POV: ele perguntou se eu prefiro devagar ou rápido… e era sobre a internet
-12. Não sou difícil. Só não abro pra qualquer um. A porta, né.
-13. Me disseram que eu sou de "pegar pesado". Na academia, claro.
-14. POV: quando ele diz "cabe mais uma?" e era sobre a pizza
-15. Comigo é assim: começou, termina. A série, gente.
+10. Eu gosto de coisa grande. Copo de açaí, gente. Que mente suja. [USADA 12-13/12]
+11. POV: ele perguntou se eu prefiro devagar ou rápido… e era sobre a internet [USADA 12-13/12]
+12. Não sou difícil. Só não abro pra qualquer um. A porta, né. [USADA 12-13/12]
+13. Me disseram que eu sou de "pegar pesado". Na academia, claro. [USADA 12-13/12]
+14. POV: quando ele diz "cabe mais uma?" e era sobre a pizza [USADA 12-13/12]
+15. Comigo é assim: começou, termina. A série, gente. [USADA 12-13/12]
 16. POV: ele pediu pra eu "aguentar firme" e era o carro empurrado
 17. [USADA 11/12] Prefiro quem faz com calma. O café, óbvio.
 
@@ -33,7 +33,7 @@
 26. [USADA 11/12] Ele jurou que tava dormindo. O status dele não.
 
 ## Indiretas amorosas
-27. Não vou mandar mensagem. Mas vou postar um story bonita.
+27. Não vou mandar mensagem. Mas vou postar um story bonita. [USADA 12-13/12]
 28. POV: eu ignorando você, mas vendo seu story primeiro [USADA 12/12]
 29. Tô bem, obrigada. A playlist triste é só coincidência.
 30. [USADA 12/12] Se você soubesse o que eu penso quando você me olha assim…
@@ -43,14 +43,14 @@
 34. POV: ele perguntando se eu sinto falta dele. Da paz eu sinto.
 
 ## Safadinha e provocativa
-35. POV: me chama que eu explico. Pessoalmente.
+35. POV: me chama que eu explico. Pessoalmente. [USADA 12-13/12]
 36. [USADA 12/12] Hoje eu tô pra conversa… ou não.
 37. Se for pra me olhar assim, chega mais perto. [USADA 12/12]
 38. [USADA 11/12] POV: eu fingindo que a roupa foi sem querer
 39. [USADA 11/12] Não provoco ninguém. Só existo.
 40. Quem aguenta meu jeito ganha o resto. [USADA 12/12]
 41. POV: ele achou que ia me conquistar com "oi sumida"
-42. Sou calma. Até alguém me tirar do sério… de um jeito bom.
+42. Sou calma. Até alguém me tirar do sério… de um jeito bom. [USADA 12-13/12]
 
 ## Respostas inesperadas
 43. "Você namoraria comigo?" Namoraria. Com outro, mas namoraria.
