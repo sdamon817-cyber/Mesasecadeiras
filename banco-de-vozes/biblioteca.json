@@ -4,14 +4,20 @@
   "texto": "Para de rolar e presta atenção nisso.",
   "duracao": 2.14,
   "origem": "b01",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "G02": {
   "arquivo": "blocos/G02.mp3",
   "texto": "Ninguém te contou isso sobre aluguel de mesas.",
   "duracao": 2.35,
   "origem": "b01",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "G03": {
   "arquivo": "blocos/G03.mp3",
@@ -38,35 +44,50 @@
   "texto": "Isso aqui parece só uma cadeira. Não é.",
   "duracao": 2.09,
   "origem": "b01",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "G06": {
   "arquivo": "blocos/G06.mp3",
   "texto": "Você ia comprar mesas sem saber disso?",
   "duracao": 2.36,
   "origem": "b01",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "G07": {
   "arquivo": "blocos/G07.mp3",
   "texto": "Três coisas que eu queria saber antes de começar.",
   "duracao": 2.4,
   "origem": "b01",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "G08": {
   "arquivo": "blocos/G08.mp3",
   "texto": "Esse é o negócio que quase ninguém considera.",
   "duracao": 2.26,
   "origem": "b01",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "G09": {
   "arquivo": "blocos/G09.mp3",
   "texto": "CLT, esse vídeo é pra você.",
   "duracao": 2.33,
   "origem": "b01",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "G10": {
   "arquivo": "blocos/G10.mp3",
@@ -83,21 +104,30 @@
   "texto": "Você tem uma garagem e não sabe o que ela pode virar.",
   "duracao": 3.43,
   "origem": "b02",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "G12": {
   "arquivo": "blocos/G12.mp3",
   "texto": "O erro número um de quem começa a alugar mesas.",
   "duracao": 2.01,
   "origem": "b02",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "D01": {
   "arquivo": "blocos/D01.mp3",
   "texto": "Mesas e cadeiras estão em aniversários, churrascos e batizados. O mercado gira o ano todo, com picos em junho, julho, novembro e dezembro.",
   "duracao": 8.96,
   "origem": "b02",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "D02": {
   "arquivo": "blocos/D02.mp3",
@@ -114,56 +144,80 @@
   "texto": "Na compra, faça três orçamentos e negocie no Pix. Levando doze jogos, peça desconto.",
   "duracao": 4.97,
   "origem": "b02",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "D04": {
   "arquivo": "blocos/D04.mp3",
   "texto": "Monte sua tabela pesquisando três concorrentes da cidade, e inclua a taxa de entrega.",
   "duracao": 5.59,
   "origem": "b03",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "D05": {
   "arquivo": "blocos/D05.mp3",
   "texto": "Cobre sinal na reserva e combine tudo por contrato. Protege você e passa confiança.",
   "duracao": 5.48,
   "origem": "b03",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "D06": {
   "arquivo": "blocos/D06.mp3",
   "texto": "No começo, o cliente busca com desconto. Depois, carretinha ou fretista do bairro.",
   "duracao": 6.0,
   "origem": "b03",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "D07": {
   "arquivo": "blocos/D07.mp3",
   "texto": "Não baixe o preço pra fechar o primeiro cliente. Ofereça entrega grátis na primeira vez.",
   "duracao": 5.51,
   "origem": "b03",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "D08": {
   "arquivo": "blocos/D08.mp3",
   "texto": "Crie seu Google Meu Negócio. Quem procura aluguel de mesas perto de casa te encontra.",
   "duracao": 5.31,
   "origem": "b03",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "D09": {
   "arquivo": "blocos/D09.mp3",
   "texto": "Estude uma etapa por noite, depois do trabalho. Uma página, uma tarefa.",
   "duracao": 4.04,
   "origem": "b04",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "D10": {
   "arquivo": "blocos/D10.mp3",
   "texto": "Doze jogos atendem festas de até cerca de quarenta e oito pessoas. Bom tamanho pra começar.",
   "duracao": 5.32,
   "origem": "b04",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "C01": {
   "arquivo": "blocos/C01.mp3",
@@ -218,7 +272,10 @@
   "texto": "Você trabalha o mês inteiro e continua apertado? Talvez o problema seja depender de uma renda só. Conheça o aluguel de mesas e cadeiras. Método Mesa Alugada, nove e noventa, link na bio!",
   "duracao": 10.35,
   "origem": "p01",
-  "usado": false
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
  },
  "R02": {
   "arquivo": "blocos/R02.mp3",
@@ -388,6 +445,96 @@
   "usado": true,
   "usado_em": [
    "tarde 12/12"
+  ]
+ },
+ "X02": {
+  "arquivo": "blocos/X02.mp3",
+  "texto": "Isso aqui parece só uma cadeira. Não é. Mesas e cadeiras estão em aniversários, churrascos e batizados. O mercado gira o ano todo, com picos em junho, julho, novembro e dezembro. Salva esse vídeo e manda pra quem quer começar.",
+  "duracao": 0,
+  "origem": "G05+D01+C02",
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
+ },
+ "X03": {
+  "arquivo": "blocos/X03.mp3",
+  "texto": "Para de rolar e presta atenção nisso. Crie seu Google Meu Negócio. Quem procura aluguel de mesas perto de casa te encontra. Salva esse vídeo e manda pra quem quer começar.",
+  "duracao": 0,
+  "origem": "G01+D08+C02",
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
+ },
+ "X04": {
+  "arquivo": "blocos/X04.mp3",
+  "texto": "Ninguém te contou isso sobre aluguel de mesas. Cobre sinal na reserva e combine tudo por contrato. Protege você e passa confiança. Tudo isso por nove e noventa, com garantia de sete dias. Link na bio!",
+  "duracao": 0,
+  "origem": "G02+D05+C04",
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
+ },
+ "X05": {
+  "arquivo": "blocos/X05.mp3",
+  "texto": "Você ia comprar mesas sem saber disso? Doze jogos atendem festas de até cerca de quarenta e oito pessoas. Bom tamanho pra começar. Conheça o Método Mesa Alugada. Pagamento único de nove e noventa.",
+  "duracao": 0,
+  "origem": "G06+D10+C05",
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
+ },
+ "X06": {
+  "arquivo": "blocos/X06.mp3",
+  "texto": "Três coisas que eu queria saber antes de começar. Na compra, faça três orçamentos e negocie no Pix. Levando doze jogos, peça desconto. O passo a passo completo tá no Método Mesa Alugada. Nove e noventa, link na bio!",
+  "duracao": 0,
+  "origem": "G07+D03+C01",
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
+ },
+ "X07": {
+  "arquivo": "blocos/X07.mp3",
+  "texto": "Você tem uma garagem e não sabe o que ela pode virar. No começo, o cliente busca com desconto. Depois, carretinha ou fretista do bairro. Tudo isso por nove e noventa, com garantia de sete dias. Link na bio!",
+  "duracao": 0,
+  "origem": "G11+D06+C04",
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
+ },
+ "X08": {
+  "arquivo": "blocos/X08.mp3",
+  "texto": "Esse é o negócio que quase ninguém considera. Monte sua tabela pesquisando três concorrentes da cidade, e inclua a taxa de entrega. Conheça o Método Mesa Alugada. Pagamento único de nove e noventa.",
+  "duracao": 0,
+  "origem": "G08+D04+C05",
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
+ },
+ "X09": {
+  "arquivo": "blocos/X09.mp3",
+  "texto": "CLT, esse vídeo é pra você. Estude uma etapa por noite, depois do trabalho. Uma página, uma tarefa. Salva esse vídeo e manda pra quem quer começar.",
+  "duracao": 0,
+  "origem": "G09+D09+C02",
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
+  ]
+ },
+ "X10": {
+  "arquivo": "blocos/X10.mp3",
+  "texto": "O erro número um de quem começa a alugar mesas. Não baixe o preço pra fechar o primeiro cliente. Ofereça entrega grátis na primeira vez. O passo a passo completo tá no Método Mesa Alugada. Nove e noventa, link na bio!",
+  "duracao": 0,
+  "origem": "G12+D07+C01",
+  "usado": true,
+  "usado_em": [
+   "noite 12/12"
   ]
  }
 }
