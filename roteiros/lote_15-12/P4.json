@@ -1,0 +1,48 @@
+{
+ "semente": 0,
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/cadeiras-brancas-empilhadas-parede-branca.jpg",
+   "texto": "Parte 4: cinco coisas que ninguém te conta sobre alugar mesas.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "1. Dezembro lota a agenda primeiro.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-mesas-brancas-baloes-coracao.jpg",
+   "texto": "2. Cadeira branca combina com qualquer festa.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-varanda-telhado.jpg",
+   "texto": "3. Peça foto da festa montada pro cliente.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/entrega-cadeiras-picape-carretinha.jpg",
+   "texto": "4. Recolha cedo no dia seguinte.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem.jpg",
+   "texto": "5. Cliente bem atendido vira cliente fixo.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-brancas-empilhadas-parede-branca.jpg",
+   "texto": "Segue pra não perder a parte 5.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
