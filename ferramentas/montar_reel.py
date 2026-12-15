@@ -166,8 +166,9 @@ def montar(roteiro, saida):
         seg = os.path.join(tmp, f"s{i}.mp4")
         run(["ffmpeg", "-y", "-loop", "1", "-i", bg, "-loop", "1", "-i", tx,
              "-filter_complex",
-             f"[0]zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={nf}:s={W}x{H}:fps={FPS}[b];"
-             f"[1]format=rgba,fade=in:st=0.05:d=0.2:alpha=1[t];[b][t]overlay=0:0:shortest=1,format=yuv420p[v]",
+             f"[0]zoompan=z='{z}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={nf}:s={W}x{H}:fps={FPS}[b];" +
+             (f"[1]format=rgba[t];" if i == 0 else f"[1]format=rgba,fade=in:st=0.05:d=0.2:alpha=1[t];")+
+             f"[b][t]overlay=0:0:shortest=1,format=yuv420p[v]",
              "-map", "[v]", "-frames:v", str(nf), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", seg])
         segs.append((seg, nf / FPS))
     # dissolves
