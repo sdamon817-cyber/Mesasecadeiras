@@ -1,0 +1,48 @@
+{
+ "semente": 2,
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "Cinco coisas que ninguém te conta sobre a festa de Natal.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-brancas-empilhadas-parede-branca.jpg",
+   "texto": "1. Família grande não cabe na mesa de casa.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-coloridas-sala.jpg",
+   "texto": "2. Mesa comprida junta todo mundo.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-varanda-telhado.jpg",
+   "texto": "3. Toalha branca ou vermelha combina.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem-2.jpg",
+   "texto": "4. Entregue no dia 24 cedo.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/entrega-cadeiras-picape-carretinha.jpg",
+   "texto": "5. Retire no dia 25 à tarde.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "Manda pra quem vai fazer a ceia.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}

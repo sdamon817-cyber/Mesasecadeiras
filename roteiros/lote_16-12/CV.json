@@ -1,0 +1,48 @@
+{
+ "semente": 4,
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/cadeiras-empilhadas-varanda.jpg",
+   "texto": "Cinco coisas que ninguém te conta sobre festa com chuva.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-brancas-empilhadas-parede-branca.jpg",
+   "texto": "1. Pergunte se tem área coberta.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-coloridas-sala.jpg",
+   "texto": "2. Leve uma lona extra.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-varanda-telhado.jpg",
+   "texto": "3. Seque as cadeiras antes de empilhar.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem-2.jpg",
+   "texto": "4. Não deixe mesa no barro.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/entrega-cadeiras-picape-carretinha.jpg",
+   "texto": "5. Avise o cliente da previsão.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-empilhadas-varanda.jpg",
+   "texto": "Salva e segue @lucrocommesas.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
