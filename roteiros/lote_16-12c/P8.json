@@ -1,0 +1,49 @@
+{
+ "semente": 300,
+ "musica": "blesksound-rap-beat-638268.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-empilhadas-quintal.jpg",
+   "texto": "Parte 8: cinco coisas que ninguém te conta sobre alugar mesas.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-brancas-empilhadas-parede-branca.jpg",
+   "texto": "1. Tenha um número só pro negócio.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/entrega-cadeiras-picape-carretinha.jpg",
+   "texto": "2. Responda com foto do estoque.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-sala.jpg",
+   "texto": "3. Mande o contrato antes da festa.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem-2.jpg",
+   "texto": "4. Agradeça depois da retirada.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "5. Guarde o contato de todo cliente.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-empilhadas-quintal.jpg",
+   "texto": "Segue pra não perder a parte 9.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
