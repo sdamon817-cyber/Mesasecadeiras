@@ -1,5 +1,5 @@
 {
- "regras": "Agendar no @lucrocommesas (channel 6b1995625ead0a865d7114e0) na grade 6h-23h30, 35-40 min entre posts. Buffer gratis: maximo 10 agendados. A cada execucao, completar ate 10. Itens com horario_nobre=true vao entre 19h e 22h; serie Parte 4 antes da Parte 5. Ao agendar, mudar status para 'agendado' e gravar post_id e dueAt.",
+ "regras": "Agendar no @lucrocommesas (channel 6b1995625ead0a865d7114e0) na grade 6h-23h30, 35-40 min entre posts. Buffer gratis: maximo 10 agendados. A cada execucao, completar ate 10. Itens com horario_nobre=true vao entre 19h e 22h; serie Parte 4 antes da Parte 5. Ao agendar, mudar status para 'agendado' e gravar post_id e dueAt. Parte 7 so depois da Parte 6 publicada.",
  "fila": [
   {
    "id": "ter2-PM",
@@ -451,6 +451,141 @@
    "status": "pendente",
    "capa_gancho": true,
    "legenda": "5 coisas que ninguém te conta sobre festa em condomínio 👀 (a 2ª pega muita gente)\n1. Salão de festa tem poucas cadeiras\n2. Avise a portaria da entrega\n3. Pergunte se tem elevador de carga\n4. Respeite o horário do condomínio\n5. Um condomínio tem muitos clientes\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio"
+  },
+  {
+   "id": "qua2-P7",
+   "video": "videos/qua2-P7.mp4",
+   "asset_id": "6b229449eaf616ccfd9d5c7b",
+   "horario_nobre": true,
+   "ordem_serie": 7,
+   "legenda": "Parte 7: 5 coisas que ninguém te conta sobre alugar mesas 👀 (a 4ª evita briga)\n1. Responda todo orçamento no mesmo dia\n2. Tenha uma tabela de preços pronta\n3. Cobre o frete à parte\n4. Confira as peças com o cliente na retirada\n5. Leve um pano pra limpar na entrega\n\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra não perder a próxima parte\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-EC",
+   "video": "videos/qua2-EC.mp4",
+   "asset_id": "6b22944a1caf2cada263ba65",
+   "horario_nobre": true,
+   "ordem_serie": null,
+   "legenda": "5 erros que ninguém te conta na hora de comprar cadeiras 👀 (o 4º é o mais comum)\n1. Escolher só pelo preço\n2. Misturar vários modelos\n3. Não testar se aguenta peso\n4. Comprar antes de ter cliente\n5. Esquecer onde vai guardar\n\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-NG",
+   "video": "videos/qua2-NG.mp4",
+   "asset_id": "6b22944c2bb0edaac0563360",
+   "horario_nobre": true,
+   "ordem_serie": null,
+   "legenda": "5 coisas que ninguém te conta sobre dar desconto 👀 (a 2ª muda tudo)\n1. Desconto só pra quantidade maior\n2. Nunca abaixe sem tirar algo do pacote\n3. Ofereça mesa e toalha juntas\n4. Cobre sinal mesmo com desconto\n5. Fale o seu preço com segurança\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-MD",
+   "video": "videos/qua2-MD.mp4",
+   "asset_id": "6b22944eeaf616ccfd9d5c80",
+   "horario_nobre": false,
+   "ordem_serie": null,
+   "legenda": "5 coisas que ninguém te conta sobre mesa dobrável 👀 (a 3ª evita acidente)\n1. Ocupa menos espaço guardada\n2. Cabe mais no carro\n3. Confira a trava antes de entregar\n4. Prefira tampo resistente\n5. Cliente gosta de mesa firme\n\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-LP",
+   "video": "videos/qua2-LP.mp4",
+   "asset_id": "6b22944f6060aee2b3417949",
+   "horario_nobre": false,
+   "ordem_serie": null,
+   "legenda": "5 coisas que ninguém te conta sobre limpar cadeiras 👀 (a 2ª salva o estoque)\n1. Use água e sabão neutro\n2. Evite produto que risca\n3. Seque à sombra\n4. Limpe logo depois da festa\n5. Cadeira limpa traz cliente de volta\n\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-VG",
+   "video": "videos/qua2-VG.mp4",
+   "asset_id": "6b229455722663628dfd3d47",
+   "horario_nobre": false,
+   "ordem_serie": null,
+   "legenda": "5 coisas que já vêm prontas no Método Mesa Alugada 👀 (a 2ª economiza horas)\n1. Contrato de aluguel pronto\n2. Oito mensagens de WhatsApp prontas\n3. Planilhas de controle\n4. Plano de 7 e de 30 dias\n5. Guia do MEI 2026\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Preguiçoso também começa: contrato, mensagens e planilhas já vêm prontos no Método Mesa Alugada 2.0. Só troca seu nome. R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-TR",
+   "video": "videos/qua2-TR.mp4",
+   "asset_id": "6b229457384f51c6fa410327",
+   "horario_nobre": false,
+   "ordem_serie": null,
+   "legenda": "5 coisas que ninguém te conta sobre transportar cadeiras 👀 (a 2ª evita prejuízo)\n1. Mesa vai por baixo\n2. Amarre bem a carga\n3. Proteja com cobertor ou papelão\n4. Não empilhe alto demais\n5. Planeje a rota antes de sair\n\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-AN",
+   "video": "videos/qua2-AN.mp4",
+   "asset_id": "6b22945845dba8e4add6027b",
+   "horario_nobre": false,
+   "ordem_serie": null,
+   "legenda": "5 coisas que ninguém te conta sobre aniversário de adulto 👀 (a 5ª é ouro)\n1. É uma das festas mais comuns do ano\n2. Quase sempre é em casa\n3. Pedem mesa pra comida e pro bolo\n4. Toalha simples resolve\n5. O aniversário volta todo ano\n\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-AV",
+   "video": "videos/qua2-AV.mp4",
+   "asset_id": "6b2294596060aee2b341795c",
+   "horario_nobre": false,
+   "ordem_serie": null,
+   "legenda": "5 coisas que ninguém te conta sobre peça quebrada 👀 (a 1ª te protege)\n1. Fotografe tudo na entrega\n2. Combine o valor da avaria antes\n3. Confira junto com o cliente\n4. Cobre com educação\n5. Tenha peças reservas\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-VL",
+   "video": "videos/qua2-VL.mp4",
+   "asset_id": "6b2294636060aee2b3417965",
+   "horario_nobre": false,
+   "ordem_serie": null,
+   "legenda": "5 contas que ninguém te conta sobre um guia de R$ 9,90 👀 (a 3ª é a que pesa)\n1. Custa menos que um lanche\n2. Você paga uma vez só\n3. Um erro de compra custa bem mais\n4. Tem garantia de 7 dias\n5. Em 7 dias você tem o plano pronto\n\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Um erro de compra custa centenas; o guia que te ajuda a evitar custa R$ 9,90, menos que um lanche. Pagamento único e garantia de 7 dias. Link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-FB",
+   "video": "videos/qua2-FB.mp4",
+   "asset_id": "6b22946a6f50ce1f1ee0f32c",
+   "horario_nobre": false,
+   "ordem_serie": null,
+   "legenda": "5 coisas que ninguém te conta sobre festa de bairro 👀 (a 2ª abre portas)\n1. Tem quermesse, festa de rua e campeonato\n2. Fale com a associação de moradores\n3. Pedem muitas cadeiras de uma vez\n4. Entrega e retirada no mesmo dia\n5. O bairro todo conhece seu nome\n\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-CR",
+   "video": "videos/qua2-CR.mp4",
+   "asset_id": "6b22946b722663628dfd3d64",
+   "horario_nobre": false,
+   "ordem_serie": null,
+   "legenda": "5 coisas que ninguém te conta sobre chá revelação 👀 (a 5ª vira cliente fixo)\n1. Quase sempre é em casa\n2. Pedem mesa pra decoração\n3. Toalha branca combina com tudo\n4. É festa pequena, mas frequente\n5. Depois vem o aniversário do bebê\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-HR",
+   "video": "videos/qua2-HR.mp4",
+   "asset_id": "6b22946d45dba8e4add60295",
+   "horario_nobre": false,
+   "ordem_serie": null,
+   "legenda": "5 coisas que ninguém te conta sobre o horário de entrega 👀 (a 2ª evita estresse)\n1. Combine uma janela de horário\n2. Chegue antes do buffet\n3. Avise quando sair de casa\n4. Deixe a retirada combinada na reserva\n5. Pontualidade vira indicação\n\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-VS",
+   "video": "videos/qua2-VS.mp4",
+   "asset_id": "6b22946e2bb0edaac0563387",
+   "horario_nobre": false,
+   "ordem_serie": null,
+   "legenda": "5 coisas que ninguém te conta sobre começar pequeno 👀 (a 1ª surpreende)\n1. Dá pra começar com 6 jogos\n2. Comece atendendo seu bairro\n3. Guarde na garagem ou no quintal\n4. Cresça com o dinheiro dos aluguéis\n5. Compre mais só quando a agenda pedir\n\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Você compra uma vez e usa o plano de 30 dias pra crescer com o dinheiro dos aluguéis. Método Mesa Alugada 2.0: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
+  },
+  {
+   "id": "qua2-PC",
+   "video": "videos/qua2-PC.mp4",
+   "asset_id": "6b22946f1caf2cada263ba90",
+   "horario_nobre": false,
+   "ordem_serie": null,
+   "legenda": "5 coisas que ninguém te conta sobre o primeiro cliente 👀 (a 4ª ninguém faz)\n1. Quase sempre é alguém conhecido\n2. Capriche na entrega\n3. Peça uma foto da festa\n4. Peça uma avaliação no Google\n5. Ele abre a porta pros próximos\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+   "status": "pendente"
   }
  ]
 }
