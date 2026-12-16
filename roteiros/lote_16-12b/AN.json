@@ -1,0 +1,49 @@
+{
+ "semente": 107,
+ "musica": "blesksound-american-football-633348.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-sala.jpg",
+   "texto": "Cinco coisas que ninguém te conta sobre aniversário de adulto.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-deposito.jpg",
+   "texto": "1. É uma das festas mais comuns do ano.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem.jpg",
+   "texto": "2. Quase sempre é em casa.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-empilhadas-varanda.jpg",
+   "texto": "3. Pedem mesa pra comida e pro bolo.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-coloridas-sala.jpg",
+   "texto": "4. Toalha simples resolve.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-empilhadas-quintal.jpg",
+   "texto": "5. O aniversário volta todo ano.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-sala.jpg",
+   "texto": "Salva e segue @lucrocommesas.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
