@@ -184,7 +184,16 @@ def montar(roteiro, saida):
         prev = lab
     total = sum(d for _, d in segs) - XF * (len(segs) - 1)
     au = os.path.join(tmp, "a.wav")
-    trilha(cortes, total, roteiro.get("semente", 1), au)
+    mus = roteiro.get("musica")  # nome de arquivo em musicas/ (licença Pixabay); senão, batida própria
+    if mus:
+        base = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "musicas")
+        info = {m["arquivo"]: m for m in json.load(open(os.path.join(base, "musicas.json")))}
+        off_m = roteiro.get("musica_offset", info.get(mus, {}).get("offset_s", 0))
+        run(["ffmpeg", "-y", "-ss", str(off_m), "-i", os.path.join(base, mus), "-t", f"{total:.3f}",
+             "-af", f"volume=0.8,afade=t=in:d=0.3,afade=t=out:st={max(0, total - 0.8):.3f}:d=0.8",
+             "-ar", "44100", "-ac", "2", au])
+    else:
+        trilha(cortes, total, roteiro.get("semente", 1), au)
     n = len(segs)
     fc.append(f"color=c=0x38E05A:s={W}x12:r={FPS}:d={total:.3f}[bar]")
     fc.append(f"[{prev}][bar]overlay=x='-{W}+{W}*t/{total:.3f}':y=0:shortest=1,format=yuv420p[v]")
