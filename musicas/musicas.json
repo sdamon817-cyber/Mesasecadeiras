@@ -1,0 +1,50 @@
+[
+ {
+  "arquivo": "blesksound-american-football-633348.mp3",
+  "humor": "energia/esporte",
+  "offset_s": 10,
+  "duracao_s": 203
+ },
+ {
+  "arquivo": "blesksound-gospel-649933.mp3",
+  "humor": "gospel/inspirador",
+  "offset_s": 6,
+  "duracao_s": 132
+ },
+ {
+  "arquivo": "blesksound-lo-fi-background-648361.mp3",
+  "humor": "lo-fi calmo",
+  "offset_s": 14,
+  "duracao_s": 186
+ },
+ {
+  "arquivo": "blesksound-rap-beat-638268.mp3",
+  "humor": "rap/trap",
+  "offset_s": 4,
+  "duracao_s": 116
+ },
+ {
+  "arquivo": "danyvin-this-is-luxury-real-estate-634726.mp3",
+  "humor": "luxo/elegante",
+  "offset_s": 6,
+  "duracao_s": 127
+ },
+ {
+  "arquivo": "prettyjohn1-motivational-526517.mp3",
+  "humor": "motivacional/beats",
+  "offset_s": 12,
+  "duracao_s": 84
+ },
+ {
+  "arquivo": "sub_clair-luxury-571903.mp3",
+  "humor": "luxo/disco",
+  "offset_s": 33,
+  "duracao_s": 150
+ },
+ {
+  "arquivo": "the_mountain-jazz-lounge-645579.mp3",
+  "humor": "jazz lounge",
+  "offset_s": 16,
+  "duracao_s": 100
+ }
+]
