@@ -1,5 +1,5 @@
 {
-  "regras": "Agendar no @lucrocommesas (channel 6b1995625ead0a865d7114e0) na grade 6h-23h30, 35-40 min entre posts. Buffer gratis: maximo 10 agendados. A cada execucao, completar ate 10. Itens com horario_nobre=true vao entre 19h e 22h; serie Parte 4 antes da Parte 5. Ao agendar, mudar status para 'agendado' e gravar post_id e dueAt. Parte 7 so depois da Parte 6 publicada. Parte 8 so depois da Parte 7 publicada. Analise 16/12: temas do lado de quem ALUGA (preco, contrato, datas, series Parte N) e produto/nicho (capa de cadeira, decoradoras) superam temas de festa do lado do cliente (casamento, churrasco, quintal). Priorizar os primeiros entre 19h e 22h. Analise 16/12 20h: TOP = erros/perguntas/onde achar clientes/estoque/series Parte N (2-6 mil views); temas de tipo de festa (casamento, quintal, chuva, formatura, igreja, salao, infantil) ficam em 200-350. Prioridade de agendamento: 1) Parte N a noite; 2) 'erros'/'perguntas'/'clientes'/'estoque'/'preco' entre 19h e 22h; 3) operacao (entrega, retirada, limpeza, transporte) de manha; 4) temas de festa por ultimo. Manhã 6h-10h tambem funciona (15/12: 1,8-2,5 mil). Analise 17/12 00h30: metricas do Buffer nao atualizaram desde 16/12 20h (sem dados novos dos posts da noite de 16/12). Noite de 17/12 reservada aos temas fortes (erros/perguntas/Parte 7/anuncio, 19h-21h40). Proximas execucoes: PREENCHER PRIMEIRO o buraco diurno (9h20-18h20 de 17/12) com temas de operacao/produto/clientes, 35-40 min entre posts, ANTES de seguir para depois do ultimo agendado. Parte 8 so na noite de 18/12 (apos Parte 7 publicada). Analise 17/12 05h30: prioridade dos pendentes para o buraco diurno de 17/12: Status do WhatsApp, comecar pequeno, sinais de comprar mais, mesa redonda e quadrada, horario de entrega, peca quebrada, CTAs (7 dias com o guia / custam mais que R$ 9,90); temas de festa do cliente por ultimo. Parte 8 so na noite de 18/12. Analise 17/12 10h30: posts de 16/12 a partir das 14h e toda a noite (Parte 6=175, sinal 186, lugares 224, mesa dobravel 134) ficaram 4-5x abaixo do esperado pra mesma idade; 16/12 teve ~25 reels + 12 imagens em 15 min. NOVA REGRA DE VOLUME: no maximo ~12-14 reels/dia, 50-90 min entre posts (nao 35), nunca rajada de imagens/Stories pelo Buffer. Noite 19h-22h20 a cada 50 min. Parte 9 (qui1-P9) so depois da Parte 8 publicada. CARROSSEIS: itens com tipo='carrossel' sao posts de imagens (instagram type 'post', assets image na ordem). No maximo 1 carrossel por dia, de preferencia 12h-13h ou 19h-21h. Medir saves/shares do carrossel vs reels antes de aumentar. QUALIDADE: antes de subir qualquer video novo, conferir quadros de TODAS as cenas (foto tem que combinar com o texto do item; usar fotos de festa montada quando o item for toalha/capa/decoracao/montagem) e adaptar a pergunta de comentario ao tipo de lista.",
+  "regras": "Agendar no @lucrocommesas (channel 6b1995625ead0a865d7114e0) na grade 6h-23h30, 35-40 min entre posts. Buffer gratis: maximo 10 agendados. A cada execucao, completar ate 10. Itens com horario_nobre=true vao entre 19h e 22h; serie Parte 4 antes da Parte 5. Ao agendar, mudar status para 'agendado' e gravar post_id e dueAt. Parte 7 so depois da Parte 6 publicada. Parte 8 so depois da Parte 7 publicada. Analise 16/12: temas do lado de quem ALUGA (preco, contrato, datas, series Parte N) e produto/nicho (capa de cadeira, decoradoras) superam temas de festa do lado do cliente (casamento, churrasco, quintal). Priorizar os primeiros entre 19h e 22h. Analise 16/12 20h: TOP = erros/perguntas/onde achar clientes/estoque/series Parte N (2-6 mil views); temas de tipo de festa (casamento, quintal, chuva, formatura, igreja, salao, infantil) ficam em 200-350. Prioridade de agendamento: 1) Parte N a noite; 2) 'erros'/'perguntas'/'clientes'/'estoque'/'preco' entre 19h e 22h; 3) operacao (entrega, retirada, limpeza, transporte) de manha; 4) temas de festa por ultimo. Manhã 6h-10h tambem funciona (15/12: 1,8-2,5 mil). Analise 17/12 00h30: metricas do Buffer nao atualizaram desde 16/12 20h (sem dados novos dos posts da noite de 16/12). Noite de 17/12 reservada aos temas fortes (erros/perguntas/Parte 7/anuncio, 19h-21h40). Proximas execucoes: PREENCHER PRIMEIRO o buraco diurno (9h20-18h20 de 17/12) com temas de operacao/produto/clientes, 35-40 min entre posts, ANTES de seguir para depois do ultimo agendado. Parte 8 so na noite de 18/12 (apos Parte 7 publicada). Analise 17/12 05h30: prioridade dos pendentes para o buraco diurno de 17/12: Status do WhatsApp, comecar pequeno, sinais de comprar mais, mesa redonda e quadrada, horario de entrega, peca quebrada, CTAs (7 dias com o guia / custam mais que R$ 9,90); temas de festa do cliente por ultimo. Parte 8 so na noite de 18/12. Analise 17/12 10h30: posts de 16/12 a partir das 14h e toda a noite (Parte 6=175, sinal 186, lugares 224, mesa dobravel 134) ficaram 4-5x abaixo do esperado pra mesma idade; 16/12 teve ~25 reels + 12 imagens em 15 min. NOVA REGRA DE VOLUME: no maximo ~12-14 reels/dia, 50-90 min entre posts (nao 35), nunca rajada de imagens/Stories pelo Buffer. Noite 19h-22h20 a cada 50 min. Parte 9 (qui1-P9) so depois da Parte 8 publicada. CARROSSEIS: itens com tipo='carrossel' sao posts de imagens (instagram type 'post', assets image na ordem). No maximo 1 carrossel por dia, de preferencia 12h-13h ou 19h-21h. Medir saves/shares do carrossel vs reels antes de aumentar. QUALIDADE: antes de subir qualquer video novo, conferir quadros de TODAS as cenas (foto tem que combinar com o texto do item; usar fotos de festa montada quando o item for toalha/capa/decoracao/montagem) e adaptar a pergunta de comentario ao tipo de lista. | 17/12 15h30: carrosseis de engajamento 1-2/dia entre 11h30 e 16h, formato diferente a cada dia (registro em aprendizados.md). car-reserva (checklist) pode ir como 2o carrossel de 18/12 ~15h ou 19/12.",
   "fila": [
     {
       "id": "ter2-PM",
@@ -812,9 +812,9 @@
       "horario_nobre": false,
       "ordem_serie": null,
       "legenda": "5 coisas que ninguém te conta sobre comprar mesas usadas 👀 (a 1ª é a mais importante)\n1. Teste se a mesa balança\n2. Confira trinca em cada cadeira\n3. Veja se o modelo ainda é vendido\n4. Compare com o preço da nova\n5. Limpe tudo antes de alugar\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
-      "status": "pendente",
-      "post_id": null,
-      "dueAt": null
+      "status": "agendado",
+      "post_id": "6b242a3b390dd77b15facc28",
+      "dueAt": "2026-12-18T06:45:00-03:00"
     },
     {
       "id": "qui1-FR",
@@ -834,9 +834,9 @@
       "horario_nobre": false,
       "ordem_serie": null,
       "legenda": "5 lugares que ninguém te conta pra comprar mesas e cadeiras 👀 (o 3º pouca gente lembra)\n1. Direto da fábrica\n2. Loja de atacado da sua região\n3. Buffet que está trocando o estoque\n4. Anúncio de usados no seu bairro\n5. Loja de artigos de festa\n\nOnde você comprou as suas? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
-      "status": "pendente",
-      "post_id": null,
-      "dueAt": null
+      "status": "agendado",
+      "post_id": "6b242a39e9232525cb4e8d9f",
+      "dueAt": "2026-12-18T06:00:00-03:00"
     },
     {
       "id": "qui1-IJ",
@@ -948,6 +948,28 @@
       "post_id": null,
       "dueAt": null,
       "como_agendar": "create_post com assets=[{\"image\":{\"id\":ID,\"metadata\":{\"altText\":ALT}}} ...] na ordem, metadata {\"instagram\":{\"type\":\"post\",\"shouldShareToFeed\":true}}"
+    },
+    {
+      "id": "car-cobraria",
+      "tipo": "carrossel",
+      "imagens": [
+        "carrosseis/engaj/c3-01.jpg",
+        "carrosseis/engaj/c3-02.jpg",
+        "carrosseis/engaj/c3-03.jpg",
+        "carrosseis/engaj/c3-04.jpg",
+        "carrosseis/engaj/c3-05.jpg",
+        "carrosseis/engaj/c3-06.jpg",
+        "carrosseis/engaj/c3-07.jpg",
+        "carrosseis/engaj/c3-08.jpg",
+        "carrosseis/engaj/c3-09.jpg",
+        "carrosseis/engaj/c3-10.jpg"
+      ],
+      "horario_nobre": false,
+      "ordem_serie": null,
+      "legenda": "Comenta 👇 Quanto você cobraria na sua cidade?",
+      "status": "agendado",
+      "post_id": "6b242a37311b9dd075dc8061",
+      "dueAt": "2026-12-18T12:30:00-03:00"
     }
   ]
 }

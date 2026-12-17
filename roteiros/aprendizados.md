@@ -1,6 +1,6 @@
 # Aprendizados — @lucrocommesas
 
-## ESTRATÉGIA ATUAL (atualizada 17/12 10h30)
+## ESTRATÉGIA ATUAL (atualizada 17/12 15h30)
 1. Temas do lado de QUEM ALUGA vencem sempre: erros de iniciante, perguntas ao cliente, onde achar clientes, primeiro estoque, capa de cadeira, contrato, datas que enchem a agenda.
 2. Formato campeão: "5 erros…" (6,6 mil) e "5 perguntas…" (3,5 mil). Produzir mais "erros/perguntas/lugares/sinais".
 3. Série "Parte N sobre alugar mesas" sempre à noite (19h–22h), uma por dia.
@@ -18,10 +18,18 @@
 - A foto de cada cena tem que combinar com o item: estoque/compra → fotos de estoque; toalha/capa/laço/decoração/montagem → fotos de festa montada (festa-jardim-*, salao-*, mesa-toalha-*, festa-quintal-*); entrega/frete → picape.
 - Pergunta de comentário adaptada à lista ("já cometeu?" para erros, "mais ouve?" para perguntas), nunca a mesma genérica em tudo.
 - Conferir que o tamanho devolvido pelo upload do Buffer bate com o arquivo local.
-- Carrossel: no máximo 1 por dia (12h–13h ou 19h–21h), checklist prático; tipo instagram "post" com as imagens na ordem. Medir saves/shares vs reels.
+- Carrossel de ENGAJAMENTO (pedido do Sr. Santos 17/12): 1–2 por dia entre 11h30 e 16h, pedindo comentário; nunca o mesmo formato dois dias seguidos; tipo instagram "post" com as imagens na ordem. Medir saves/shares vs reels.
 - Outra sessão também mexe no repositório/Buffer: puxar e listar agendados antes de decidir, nunca desfazer o que ela agendou.
 
+## CARROSSÉIS JÁ USADOS (formato | tema | data)
+- Isso ou aquilo | 5 decisões de quem começa | 17/12 12h15
+- Verdade ou mito | 5 afirmações sobre alugar mesas | 17/12 15h45
+- Qual o preço justo na sua cidade? | Quanto você cobraria (8 itens) | 18/12 12h30
+- Pendente na fila: checklist "6 coisas antes de confirmar reserva" (car-reserva)
+- Próximos formatos livres: Monte seu kit, Erro ou acerto?, Complete a frase, Qual você escolheria? (não repetir Preço em 19/12)
+
 ## Histórico
+- 17/12 15h30 — Métricas de vídeo do Buffer seguem paradas em 17/12 06h55 (posts de 17/12 sem dados reais; 6h=25 views é só atraso). Sem dado novo: estratégia mantida, alerta de queda da noite de 16/12 continua (Sr. Santos já avisado às 10h30). Pesquisa web: posts interativos/perguntas e carrossel com pedido de comentário na 1ª linha geram mais comentários. Agendados: carrossel 'Quanto você cobraria?' 18/12 12h30 (10 slides, sem preço inventado) e reels 18/12 6h (lugares pra comprar mesas) e 6h45 (mesas usadas). 24 reels pendentes → sem lote novo. Próxima rodada: medir os 2 carrosséis de 17/12 (comentários) e a noite de 17/12; 18/12 noite: Parte 8 + erros de orçamento/perguntas ao fornecedor/cobrando barato.
 - 17/12 11h — Revisão de qualidade do lote 17/12: IJ (itens pra alugar junto) e MT (erros na montagem) mostravam só cadeira empilhada com texto de toalha/tenda/mesa de bolo → refeitos (qui1-IJb/MTb) com fotos de festa montada; itens do IJ trocados pelos que têm foto real (toalha, capa, laço, caminho e centro de mesa). Perguntas de comentário adaptadas em todos os 12. Carrossel "6 coisas pra conferir antes de confirmar uma reserva" (8 slides) pronto na fila (car-reserva). Outra sessão agendou carrossel "isso ou aquilo" 17/12 12h15 no lugar do reel RQ (voltou pra fila).
 - 17/12 10h30 — Métricas atualizadas 09h55. Ranking (idade ≥12h): 5 erros de quem começa 6.592; 5 perguntas ao cliente 3.487; capa de cadeira 2.862 (subiu de 1,9 mil); onde achar clientes 2.740; primeiro estoque 2.147; Parte 5 1.895; datas que enchem a agenda 1.627 e contrato 1.618 (com 22–24h). ALERTA: tudo de 16/12 após 14h ficou muito abaixo — Réveillon 708, agenda 454, foto 366, desconto 357, cliente fixo 295, aumentar estoque 264, férias 250, lugares pra divulgar 224, sinal 186, Parte 6 175 (Parte 5 tinha 1,9 mil), Método 146, mesa dobrável 134. Na mesma idade (~12h), contrato/datas tinham ~900. Causa provável: volume (≈25 reels + 12 imagens em 15 min em 16/12) diluindo a distribuição; possível restrição — Sr. Santos avisado para checar Status da conta. Ação: 17/12 reduzido a 15 reels; meio do dia a cada 90 min (11h30 Status do WhatsApp, 13h peça quebrada, 14h30 começar pequeno, 16h mesa redonda/quadrada, 17h30 sinais de comprar mais) e noite a cada 50 min (19h erros ao comprar cadeiras, 19h50 perguntas antes de comprar, 20h40 Parte 7, 21h30 erros do 1º mês, 22h20 1º anúncio). Próxima rodada: medir Parte 7 e a noite de 17/12; se seguirem <300 com 12h, reduzir ainda mais (8–10/dia). Parte 8 só na noite de 18/12.
 - 17/12 05h30 — Métricas de vídeo do Buffer seguem paradas em 16/12 18h16 (só as imagens atualizaram: 54–64 views, confirma regra 9). Sem dado novo, estratégia mantida. Grade cheia (10/10): 6h–8h40 operação/clientes e 19h–21h40 temas fortes + Parte 7, todos com capa 700 ms. Próxima rodada (após 8h40): preencher 9h20–18h20 de 17/12 nesta ordem de prioridade dos pendentes: Status do WhatsApp, começar pequeno, sinais de comprar mais, mesa redonda e quadrada, horário de entrega, peça quebrada, 7 dias com o guia / custam mais que R$ 9,90 (CTA). Deixar por último os temas de festa do cliente (Natal, condomínio, aniversário adulto, bairro, chá revelação, fim de ano da empresa). Parte 8 só na noite de 18/12 (após a Parte 7 sair 17/12 20h20).
