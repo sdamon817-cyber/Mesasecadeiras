@@ -1,0 +1,10 @@
+{"slides":[
+ {"tipo":"capa","foto":"banco-de-imagens/festa-jardim-mesas-capas-azul-marinho.jpg","selo":"CHECKLIST DE QUEM ALUGA MESAS","titulo":"6 coisas pra conferir antes de confirmar uma reserva","sub":"Salva pra usar no próximo cliente"},
+ {"tipo":"item","foto":"banco-de-imagens/estoque-mesas-cadeiras-garagem.jpg","num":"1","titulo":"Data e horário","texto":"Anote o dia da festa, a hora da entrega e a hora da retirada."},
+ {"tipo":"item","foto":"banco-de-imagens/entrega-cadeiras-picape-carretinha.jpg","num":"2","titulo":"Endereço e bairro","texto":"Com o bairro você já calcula o frete e evita surpresa no caminho."},
+ {"tipo":"item","foto":"banco-de-imagens/jogo-mesa-preta-4-cadeiras.jpg","num":"3","titulo":"Quantos jogos","texto":"Pergunte quantos convidados vão sentar. Em geral, 1 jogo atende 4 pessoas."},
+ {"tipo":"item","foto":"banco-de-imagens/estoque-cadeiras-empilhadas-deposito.jpg","num":"4","titulo":"Frete combinado","texto":"Diga o valor do frete antes de fechar, não na hora da entrega."},
+ {"tipo":"item","foto":"banco-de-imagens/estoque-cadeiras-empilhadas-sala.jpg","num":"5","titulo":"Sinal pago","texto":"Sem sinal, a data não está garantida. Peça o comprovante."},
+ {"tipo":"item","foto":"banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg","num":"6","titulo":"Contrato enviado","texto":"Quantidade, valor e o que acontece se quebrar uma peça. Tudo por escrito."},
+ {"tipo":"cta","foto":"banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg","titulo":"Salva esse checklist","texto":"Manda pra quem quer renda extra e segue @lucrocommesas","extra":"Contrato e mensagens prontas: Método Mesa Alugada 2.0, R$ 9,90, link na bio."}
+]}

@@ -3,43 +3,43 @@
  "musica": "blesksound-lo-fi-background-648361.mp3",
  "cenas": [
   {
-   "foto": "banco-de-imagens/jogo-mesa-preta-4-cadeiras.jpg",
+   "foto": "banco-de-imagens/salao-decorado-azul-mesas-capas.jpg",
    "texto": "Cinco itens que ninguém te conta que dá pra alugar junto com a mesa.",
    "destaque": 2,
    "dur": 3.0
   },
   {
-   "foto": "banco-de-imagens/estoque-mesas-cadeiras-empilhadas-quintal.jpg",
+   "foto": "banco-de-imagens/mesa-toalha-lilas-montada.jpg",
    "texto": "1. Toalha.",
    "destaque": 2,
    "dur": 2.3
   },
   {
-   "foto": "banco-de-imagens/cadeiras-brancas-empilhadas-parede-branca.jpg",
+   "foto": "banco-de-imagens/festa-jardim-capas-cadeira-laco-vermelho.jpg",
    "texto": "2. Capa de cadeira.",
    "destaque": 2,
    "dur": 2.3
   },
   {
-   "foto": "banco-de-imagens/entrega-cadeiras-picape-carretinha.jpg",
-   "texto": "3. Tenda.",
+   "foto": "banco-de-imagens/festa-jardim-mesas-amarelo.jpg",
+   "texto": "3. Laço de cadeira.",
    "destaque": 2,
    "dur": 2.3
   },
   {
-   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-sala.jpg",
-   "texto": "4. Caixa térmica.",
+   "foto": "banco-de-imagens/festa-jardim-mesas-capas-azul-marinho.jpg",
+   "texto": "4. Caminho de mesa.",
    "destaque": 2,
    "dur": 2.3
   },
   {
-   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem.jpg",
-   "texto": "5. Mesa de bolo.",
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "5. Centro de mesa.",
    "destaque": 2,
    "dur": 2.3
   },
   {
-   "foto": "banco-de-imagens/jogo-mesa-preta-4-cadeiras.jpg",
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
    "texto": "Salva pra montar seu pacote.",
    "destaque": 2,
    "cor": "verde",

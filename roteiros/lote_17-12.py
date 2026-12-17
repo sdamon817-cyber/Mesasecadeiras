@@ -35,8 +35,8 @@ V = [
  ("LB", "Cinco lugares que ninguém te conta pra comprar mesas e cadeiras.", "estoque-cadeiras-empilhadas-deposito", 2, "(o 3º pouca gente lembra)",
   ["Direto da fábrica.", "Loja de atacado da sua região.", "Buffet que está trocando o estoque.", "Anúncio de usados no seu bairro.", "Loja de artigos de festa."],
   "Manda pra quem quer começar.", False),
- ("IJ", "Cinco itens que ninguém te conta que dá pra alugar junto com a mesa.", "jogo-mesa-preta-4-cadeiras", 2, "(o 4º aumenta o ticket)",
-  ["Toalha.", "Capa de cadeira.", "Tenda.", "Caixa térmica.", "Mesa de bolo."],
+ ("IJ", "Cinco itens que ninguém te conta que dá pra alugar junto com a mesa.", "jogo-mesa-preta-4-cadeiras", 2, "(o 2º aumenta o ticket)",
+  ["Toalha.", "Capa de cadeira.", "Laço de cadeira.", "Caminho de mesa.", "Centro de mesa."],
   "Salva pra montar seu pacote.", False),
  ("CB", "Cinco sinais que ninguém te conta de que você está cobrando barato.", "estoque-cadeiras-coloridas-sala", 2, "(o 2º é o mais claro)",
   ["A agenda lota e sobra pouco dinheiro.", "Ninguém nunca pede desconto.", "Você paga o frete do seu bolso.", "O concorrente cobra bem mais.", "Peça quebrada vira prejuízo."],
@@ -67,6 +67,8 @@ VENDA = {
 
 CTA_VENDA = "📘 Método Mesa Alugada: R$ 9,90, link na bio."
 
+
+# Obs.: IJ e MT foram re-renderizados (qui1-IJb/MTb) com fotos de festa montada que combinam com cada item; ver roteiros/lote_17-12/IJ.json e MT.json.
 
 def main():
     out = "roteiros/lote_17-12"
