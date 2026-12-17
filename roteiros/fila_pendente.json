@@ -1,5 +1,5 @@
 {
-  "regras": "Agendar no @lucrocommesas (channel 6b1995625ead0a865d7114e0) na grade 6h-23h30, 35-40 min entre posts. Buffer gratis: maximo 10 agendados. A cada execucao, completar ate 10. Itens com horario_nobre=true vao entre 19h e 22h; serie Parte 4 antes da Parte 5. Ao agendar, mudar status para 'agendado' e gravar post_id e dueAt. Parte 7 so depois da Parte 6 publicada. Parte 8 so depois da Parte 7 publicada. Analise 16/12: temas do lado de quem ALUGA (preco, contrato, datas, series Parte N) e produto/nicho (capa de cadeira, decoradoras) superam temas de festa do lado do cliente (casamento, churrasco, quintal). Priorizar os primeiros entre 19h e 22h. Analise 16/12 20h: TOP = erros/perguntas/onde achar clientes/estoque/series Parte N (2-6 mil views); temas de tipo de festa (casamento, quintal, chuva, formatura, igreja, salao, infantil) ficam em 200-350. Prioridade de agendamento: 1) Parte N a noite; 2) 'erros'/'perguntas'/'clientes'/'estoque'/'preco' entre 19h e 22h; 3) operacao (entrega, retirada, limpeza, transporte) de manha; 4) temas de festa por ultimo. Manhã 6h-10h tambem funciona (15/12: 1,8-2,5 mil). Analise 17/12 00h30: metricas do Buffer nao atualizaram desde 16/12 20h (sem dados novos dos posts da noite de 16/12). Noite de 17/12 reservada aos temas fortes (erros/perguntas/Parte 7/anuncio, 19h-21h40). Proximas execucoes: PREENCHER PRIMEIRO o buraco diurno (9h20-18h20 de 17/12) com temas de operacao/produto/clientes, 35-40 min entre posts, ANTES de seguir para depois do ultimo agendado. Parte 8 so na noite de 18/12 (apos Parte 7 publicada). Analise 17/12 05h30: prioridade dos pendentes para o buraco diurno de 17/12: Status do WhatsApp, comecar pequeno, sinais de comprar mais, mesa redonda e quadrada, horario de entrega, peca quebrada, CTAs (7 dias com o guia / custam mais que R$ 9,90); temas de festa do cliente por ultimo. Parte 8 so na noite de 18/12. Analise 17/12 10h30: posts de 16/12 a partir das 14h e toda a noite (Parte 6=175, sinal 186, lugares 224, mesa dobravel 134) ficaram 4-5x abaixo do esperado pra mesma idade; 16/12 teve ~25 reels + 12 imagens em 15 min. NOVA REGRA DE VOLUME: no maximo ~12-14 reels/dia, 50-90 min entre posts (nao 35), nunca rajada de imagens/Stories pelo Buffer. Noite 19h-22h20 a cada 50 min. Parte 9 (qui1-P9) so depois da Parte 8 publicada.",
+  "regras": "Agendar no @lucrocommesas (channel 6b1995625ead0a865d7114e0) na grade 6h-23h30, 35-40 min entre posts. Buffer gratis: maximo 10 agendados. A cada execucao, completar ate 10. Itens com horario_nobre=true vao entre 19h e 22h; serie Parte 4 antes da Parte 5. Ao agendar, mudar status para 'agendado' e gravar post_id e dueAt. Parte 7 so depois da Parte 6 publicada. Parte 8 so depois da Parte 7 publicada. Analise 16/12: temas do lado de quem ALUGA (preco, contrato, datas, series Parte N) e produto/nicho (capa de cadeira, decoradoras) superam temas de festa do lado do cliente (casamento, churrasco, quintal). Priorizar os primeiros entre 19h e 22h. Analise 16/12 20h: TOP = erros/perguntas/onde achar clientes/estoque/series Parte N (2-6 mil views); temas de tipo de festa (casamento, quintal, chuva, formatura, igreja, salao, infantil) ficam em 200-350. Prioridade de agendamento: 1) Parte N a noite; 2) 'erros'/'perguntas'/'clientes'/'estoque'/'preco' entre 19h e 22h; 3) operacao (entrega, retirada, limpeza, transporte) de manha; 4) temas de festa por ultimo. Manhã 6h-10h tambem funciona (15/12: 1,8-2,5 mil). Analise 17/12 00h30: metricas do Buffer nao atualizaram desde 16/12 20h (sem dados novos dos posts da noite de 16/12). Noite de 17/12 reservada aos temas fortes (erros/perguntas/Parte 7/anuncio, 19h-21h40). Proximas execucoes: PREENCHER PRIMEIRO o buraco diurno (9h20-18h20 de 17/12) com temas de operacao/produto/clientes, 35-40 min entre posts, ANTES de seguir para depois do ultimo agendado. Parte 8 so na noite de 18/12 (apos Parte 7 publicada). Analise 17/12 05h30: prioridade dos pendentes para o buraco diurno de 17/12: Status do WhatsApp, comecar pequeno, sinais de comprar mais, mesa redonda e quadrada, horario de entrega, peca quebrada, CTAs (7 dias com o guia / custam mais que R$ 9,90); temas de festa do cliente por ultimo. Parte 8 so na noite de 18/12. Analise 17/12 10h30: posts de 16/12 a partir das 14h e toda a noite (Parte 6=175, sinal 186, lugares 224, mesa dobravel 134) ficaram 4-5x abaixo do esperado pra mesma idade; 16/12 teve ~25 reels + 12 imagens em 15 min. NOVA REGRA DE VOLUME: no maximo ~12-14 reels/dia, 50-90 min entre posts (nao 35), nunca rajada de imagens/Stories pelo Buffer. Noite 19h-22h20 a cada 50 min. Parte 9 (qui1-P9) so depois da Parte 8 publicada. CARROSSEIS: itens com tipo='carrossel' sao posts de imagens (instagram type 'post', assets image na ordem). No maximo 1 carrossel por dia, de preferencia 12h-13h ou 19h-21h. Medir saves/shares do carrossel vs reels antes de aumentar. QUALIDADE: antes de subir qualquer video novo, conferir quadros de TODAS as cenas (foto tem que combinar com o texto do item; usar fotos de festa montada quando o item for toalha/capa/decoracao/montagem) e adaptar a pergunta de comentario ao tipo de lista.",
   "fila": [
     {
       "id": "ter2-PM",
@@ -840,8 +840,8 @@
     },
     {
       "id": "qui1-IJ",
-      "video": "videos/qui1-IJ.mp4",
-      "asset_id": "6b23e5b7bfab9666a9d317d2",
+      "video": "videos/qui1-IJb.mp4",
+      "asset_id": "6b23e76623ff6501b896c32d",
       "horario_nobre": false,
       "ordem_serie": null,
       "legenda": "5 itens que ninguém te conta que dá pra alugar junto com a mesa 👀 (o 2º aumenta o ticket)\n1. Toalha\n2. Capa de cadeira\n3. Laço de cadeira\n4. Caminho de mesa\n5. Centro de mesa\n\nQual desses você já aluga? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
@@ -873,8 +873,8 @@
     },
     {
       "id": "qui1-MT",
-      "video": "videos/qui1-MT.mp4",
-      "asset_id": "6b23e5bb0085a886dfab03ef",
+      "video": "videos/qui1-MTb.mp4",
+      "asset_id": "6b23e7671b19cbeb1c4c6123",
       "horario_nobre": false,
       "ordem_serie": null,
       "legenda": "5 erros que ninguém te conta na hora de montar as mesas 👀 (o 4º irrita o cliente)\n1. Não perguntar onde vai a mesa do bolo\n2. Deixar mesa em chão torto\n3. Esquecer espaço pra passar\n4. Montar sem o cliente ver\n5. Deixar cadeira suja na mesa\n\nQual desses você já viu acontecer? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
@@ -903,6 +903,51 @@
       "status": "pendente",
       "post_id": null,
       "dueAt": null
+    },
+    {
+      "id": "car-reserva",
+      "tipo": "carrossel",
+      "imagens": [
+        {
+          "id": "6b23e7775e061ca01421d826",
+          "altText": "Checklist: 6 coisas pra conferir antes de confirmar uma reserva"
+        },
+        {
+          "id": "6b23e77823ff6501b896c355",
+          "altText": "1. Data e horário"
+        },
+        {
+          "id": "6b23e779bfab9666a9d31a83",
+          "altText": "2. Endereço e bairro"
+        },
+        {
+          "id": "6b23e77a568df911edac0eea",
+          "altText": "3. Quantos jogos"
+        },
+        {
+          "id": "6b23e77b5e061ca01421d82b",
+          "altText": "4. Frete combinado"
+        },
+        {
+          "id": "6b23e77c5caa64f6ec042ba6",
+          "altText": "5. Sinal pago"
+        },
+        {
+          "id": "6b23e77dbfab9666a9d31a8b",
+          "altText": "6. Contrato enviado"
+        },
+        {
+          "id": "6b23e77e1b19cbeb1c4c6155",
+          "altText": "Salva esse checklist e segue @lucrocommesas"
+        }
+      ],
+      "horario_nobre": true,
+      "ordem_serie": null,
+      "legenda": "Checklist de quem aluga mesas: 6 coisas pra conferir antes de confirmar uma reserva ✅\n\n1. Data e horário (entrega e retirada)\n2. Endereço e bairro\n3. Quantos jogos\n4. Frete combinado\n5. Sinal pago\n6. Contrato enviado\n\nQual desses você costuma esquecer? Comenta o número 👇\n💾 Salva pra usar no próximo cliente\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Contrato e mensagens prontas no Método Mesa Alugada 2.0: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+      "status": "pendente",
+      "post_id": null,
+      "dueAt": null,
+      "como_agendar": "create_post com assets=[{\"image\":{\"id\":ID,\"metadata\":{\"altText\":ALT}}} ...] na ordem, metadata {\"instagram\":{\"type\":\"post\",\"shouldShareToFeed\":true}}"
     }
   ]
 }
