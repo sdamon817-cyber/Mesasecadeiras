@@ -1,0 +1,49 @@
+{
+ "semente": 403,
+ "musica": "prettyjohn1-motivational-526517.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem-2.jpg",
+   "texto": "Cinco coisas que ninguém te conta sobre comprar mesas usadas.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-deposito.jpg",
+   "texto": "1. Teste se a mesa balança.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-empilhadas-quintal.jpg",
+   "texto": "2. Confira trinca em cada cadeira.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-empilhadas-varanda.jpg",
+   "texto": "3. Veja se o modelo ainda é vendido.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-coloridas-sala.jpg",
+   "texto": "4. Compare com o preço da nova.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-varanda-telhado.jpg",
+   "texto": "5. Limpe tudo antes de alugar.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem-2.jpg",
+   "texto": "Salva antes de comprar.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}

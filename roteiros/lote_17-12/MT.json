@@ -1,0 +1,49 @@
+{
+ "semente": 409,
+ "musica": "sub_clair-luxury-571903.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "Cinco erros que ninguém te conta na hora de montar as mesas.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-sala.jpg",
+   "texto": "1. Não perguntar onde vai a mesa do bolo.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem.jpg",
+   "texto": "2. Deixar mesa em chão torto.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-empilhadas-varanda.jpg",
+   "texto": "3. Esquecer espaço pra passar.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-deposito.jpg",
+   "texto": "4. Montar sem o cliente ver.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-empilhadas-quintal.jpg",
+   "texto": "5. Deixar cadeira suja na mesa.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "Salva pra próxima entrega.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}

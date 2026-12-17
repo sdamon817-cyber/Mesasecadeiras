@@ -1,0 +1,49 @@
+{
+ "semente": 408,
+ "musica": "blesksound-rap-beat-638268.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/cadeiras-empilhadas-varanda.jpg",
+   "texto": "Cinco perguntas que ninguém te conta que todo cliente faz.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-brancas-empilhadas-parede-branca.jpg",
+   "texto": "1. Quanto fica o jogo?",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-coloridas-sala.jpg",
+   "texto": "2. Vocês entregam?",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-varanda-telhado.jpg",
+   "texto": "3. Tem toalha junto?",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem-2.jpg",
+   "texto": "4. Que horas buscam?",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/entrega-cadeiras-picape-carretinha.jpg",
+   "texto": "5. E se quebrar uma cadeira?",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-empilhadas-varanda.jpg",
+   "texto": "Salva e deixa as respostas prontas.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
