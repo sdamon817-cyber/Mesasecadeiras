@@ -1,5 +1,5 @@
 {
-  "regras": "Agendar no @lucrocommesas (channel 6b1995625ead0a865d7114e0) na grade 6h-23h30, 35-40 min entre posts. Buffer gratis: maximo 10 agendados. A cada execucao, completar ate 10. Itens com horario_nobre=true vao entre 19h e 22h; serie Parte 4 antes da Parte 5. Ao agendar, mudar status para 'agendado' e gravar post_id e dueAt. Parte 7 so depois da Parte 6 publicada. Parte 8 so depois da Parte 7 publicada. Analise 16/12: temas do lado de quem ALUGA (preco, contrato, datas, series Parte N) e produto/nicho (capa de cadeira, decoradoras) superam temas de festa do lado do cliente (casamento, churrasco, quintal). Priorizar os primeiros entre 19h e 22h. Analise 16/12 20h: TOP = erros/perguntas/onde achar clientes/estoque/series Parte N (2-6 mil views); temas de tipo de festa (casamento, quintal, chuva, formatura, igreja, salao, infantil) ficam em 200-350. Prioridade de agendamento: 1) Parte N a noite; 2) 'erros'/'perguntas'/'clientes'/'estoque'/'preco' entre 19h e 22h; 3) operacao (entrega, retirada, limpeza, transporte) de manha; 4) temas de festa por ultimo. Manhã 6h-10h tambem funciona (15/12: 1,8-2,5 mil). Analise 17/12 00h30: metricas do Buffer nao atualizaram desde 16/12 20h (sem dados novos dos posts da noite de 16/12). Noite de 17/12 reservada aos temas fortes (erros/perguntas/Parte 7/anuncio, 19h-21h40). Proximas execucoes: PREENCHER PRIMEIRO o buraco diurno (9h20-18h20 de 17/12) com temas de operacao/produto/clientes, 35-40 min entre posts, ANTES de seguir para depois do ultimo agendado. Parte 8 so na noite de 18/12 (apos Parte 7 publicada). Analise 17/12 05h30: prioridade dos pendentes para o buraco diurno de 17/12: Status do WhatsApp, comecar pequeno, sinais de comprar mais, mesa redonda e quadrada, horario de entrega, peca quebrada, CTAs (7 dias com o guia / custam mais que R$ 9,90); temas de festa do cliente por ultimo. Parte 8 so na noite de 18/12. Analise 17/12 10h30: posts de 16/12 a partir das 14h e toda a noite (Parte 6=175, sinal 186, lugares 224, mesa dobravel 134) ficaram 4-5x abaixo do esperado pra mesma idade; 16/12 teve ~25 reels + 12 imagens em 15 min. NOVA REGRA DE VOLUME: no maximo ~12-14 reels/dia, 50-90 min entre posts (nao 35), nunca rajada de imagens/Stories pelo Buffer. Noite 19h-22h20 a cada 50 min.",
+  "regras": "Agendar no @lucrocommesas (channel 6b1995625ead0a865d7114e0) na grade 6h-23h30, 35-40 min entre posts. Buffer gratis: maximo 10 agendados. A cada execucao, completar ate 10. Itens com horario_nobre=true vao entre 19h e 22h; serie Parte 4 antes da Parte 5. Ao agendar, mudar status para 'agendado' e gravar post_id e dueAt. Parte 7 so depois da Parte 6 publicada. Parte 8 so depois da Parte 7 publicada. Analise 16/12: temas do lado de quem ALUGA (preco, contrato, datas, series Parte N) e produto/nicho (capa de cadeira, decoradoras) superam temas de festa do lado do cliente (casamento, churrasco, quintal). Priorizar os primeiros entre 19h e 22h. Analise 16/12 20h: TOP = erros/perguntas/onde achar clientes/estoque/series Parte N (2-6 mil views); temas de tipo de festa (casamento, quintal, chuva, formatura, igreja, salao, infantil) ficam em 200-350. Prioridade de agendamento: 1) Parte N a noite; 2) 'erros'/'perguntas'/'clientes'/'estoque'/'preco' entre 19h e 22h; 3) operacao (entrega, retirada, limpeza, transporte) de manha; 4) temas de festa por ultimo. Manhã 6h-10h tambem funciona (15/12: 1,8-2,5 mil). Analise 17/12 00h30: metricas do Buffer nao atualizaram desde 16/12 20h (sem dados novos dos posts da noite de 16/12). Noite de 17/12 reservada aos temas fortes (erros/perguntas/Parte 7/anuncio, 19h-21h40). Proximas execucoes: PREENCHER PRIMEIRO o buraco diurno (9h20-18h20 de 17/12) com temas de operacao/produto/clientes, 35-40 min entre posts, ANTES de seguir para depois do ultimo agendado. Parte 8 so na noite de 18/12 (apos Parte 7 publicada). Analise 17/12 05h30: prioridade dos pendentes para o buraco diurno de 17/12: Status do WhatsApp, comecar pequeno, sinais de comprar mais, mesa redonda e quadrada, horario de entrega, peca quebrada, CTAs (7 dias com o guia / custam mais que R$ 9,90); temas de festa do cliente por ultimo. Parte 8 so na noite de 18/12. Analise 17/12 10h30: posts de 16/12 a partir das 14h e toda a noite (Parte 6=175, sinal 186, lugares 224, mesa dobravel 134) ficaram 4-5x abaixo do esperado pra mesma idade; 16/12 teve ~25 reels + 12 imagens em 15 min. NOVA REGRA DE VOLUME: no maximo ~12-14 reels/dia, 50-90 min entre posts (nao 35), nunca rajada de imagens/Stories pelo Buffer. Noite 19h-22h20 a cada 50 min. Parte 9 (qui1-P9) so depois da Parte 8 publicada.",
   "fila": [
     {
       "id": "ter2-PM",
@@ -771,6 +771,138 @@
       "status": "agendado",
       "post_id": "6b23e3afab927ad60097e2e6",
       "dueAt": "2026-12-17T17:30:00-03:00"
+    },
+    {
+      "id": "qui1-P9",
+      "video": "videos/qui1-P9.mp4",
+      "asset_id": "6b23e5af0085a886dfab03e7",
+      "horario_nobre": true,
+      "ordem_serie": 9,
+      "legenda": "Parte 9: 5 coisas que ninguém te conta sobre alugar mesas 👀 (a 2ª quase ninguém faz)\n1. Tenha um caderno ou planilha de reservas\n2. Confirme a festa um dia antes\n3. Leve peças a mais na entrega\n4. Separe o dinheiro do negócio\n5. Peça indicação pra cliente satisfeito\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra não perder a próxima parte\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+      "status": "pendente",
+      "post_id": null,
+      "dueAt": null
+    },
+    {
+      "id": "qui1-EO",
+      "video": "videos/qui1-EO.mp4",
+      "asset_id": "6b23e5b05caa64f6ec0428de",
+      "horario_nobre": true,
+      "ordem_serie": null,
+      "legenda": "5 erros que ninguém te conta na hora de passar orçamento 👀 (o 3º perde o cliente)\n1. Demorar pra responder\n2. Mandar só o preço, sem foto\n3. Não perguntar a data e o bairro\n4. Esquecer de falar do frete\n5. Não perguntar se pode reservar\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+      "status": "pendente",
+      "post_id": null,
+      "dueAt": null
+    },
+    {
+      "id": "qui1-PF",
+      "video": "videos/qui1-PF.mp4",
+      "asset_id": "6b23e5b25caa64f6ec0428e1",
+      "horario_nobre": true,
+      "ordem_serie": null,
+      "legenda": "5 perguntas que ninguém te conta pra fazer ao fornecedor de mesas 👀 (a 4ª evita prejuízo)\n1. Quanto peso a cadeira aguenta?\n2. Tem desconto pra quantidade?\n3. Quanto custa o frete até você?\n4. Tem peça de reposição?\n5. Vende o mesmo modelo depois?\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+      "status": "pendente",
+      "post_id": null,
+      "dueAt": null
+    },
+    {
+      "id": "qui1-MU",
+      "video": "videos/qui1-MU.mp4",
+      "asset_id": "6b23e5b35caa64f6ec0428e3",
+      "horario_nobre": false,
+      "ordem_serie": null,
+      "legenda": "5 coisas que ninguém te conta sobre comprar mesas usadas 👀 (a 1ª é a mais importante)\n1. Teste se a mesa balança\n2. Confira trinca em cada cadeira\n3. Veja se o modelo ainda é vendido\n4. Compare com o preço da nova\n5. Limpe tudo antes de alugar\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+      "status": "pendente",
+      "post_id": null,
+      "dueAt": null
+    },
+    {
+      "id": "qui1-FR",
+      "video": "videos/qui1-FR.mp4",
+      "asset_id": "6b23e5b423ff6501b896c096",
+      "horario_nobre": false,
+      "ordem_serie": null,
+      "legenda": "5 erros que ninguém te conta na hora de cobrar o frete 👀 (o 1º é o mais comum)\n1. Dar o frete de graça pra todo mundo\n2. Não cobrar ida e volta\n3. Esquecer o tempo de montar\n4. Não ter uma tabela por bairro\n5. Falar do frete só no final\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+      "status": "pendente",
+      "post_id": null,
+      "dueAt": null
+    },
+    {
+      "id": "qui1-LB",
+      "video": "videos/qui1-LB.mp4",
+      "asset_id": "6b23e5b523ff6501b896c097",
+      "horario_nobre": false,
+      "ordem_serie": null,
+      "legenda": "5 lugares que ninguém te conta pra comprar mesas e cadeiras 👀 (o 3º pouca gente lembra)\n1. Direto da fábrica\n2. Loja de atacado da sua região\n3. Buffet que está trocando o estoque\n4. Anúncio de usados no seu bairro\n5. Loja de artigos de festa\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+      "status": "pendente",
+      "post_id": null,
+      "dueAt": null
+    },
+    {
+      "id": "qui1-IJ",
+      "video": "videos/qui1-IJ.mp4",
+      "asset_id": "6b23e5b7bfab9666a9d317d2",
+      "horario_nobre": false,
+      "ordem_serie": null,
+      "legenda": "5 itens que ninguém te conta que dá pra alugar junto com a mesa 👀 (o 4º aumenta o ticket)\n1. Toalha\n2. Capa de cadeira\n3. Tenda\n4. Caixa térmica\n5. Mesa de bolo\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+      "status": "pendente",
+      "post_id": null,
+      "dueAt": null
+    },
+    {
+      "id": "qui1-CB",
+      "video": "videos/qui1-CB.mp4",
+      "asset_id": "6b23e5b8568df911edac0c25",
+      "horario_nobre": true,
+      "ordem_serie": null,
+      "legenda": "5 sinais que ninguém te conta de que você está cobrando barato 👀 (o 2º é o mais claro)\n1. A agenda lota e sobra pouco dinheiro\n2. Ninguém nunca pede desconto\n3. Você paga o frete do seu bolso\n4. O concorrente cobra bem mais\n5. Peça quebrada vira prejuízo\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 A planilha de preços pronta tá no Método Mesa Alugada 2.0: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+      "status": "pendente",
+      "post_id": null,
+      "dueAt": null
+    },
+    {
+      "id": "qui1-PT",
+      "video": "videos/qui1-PT.mp4",
+      "asset_id": "6b23e5b90085a886dfab03ec",
+      "horario_nobre": true,
+      "ordem_serie": null,
+      "legenda": "5 perguntas que ninguém te conta que todo cliente faz 👀 (a 5ª pega muita gente)\n1. Quanto fica o jogo?\n2. Vocês entregam?\n3. Tem toalha junto?\n4. Que horas buscam?\n5. E se quebrar uma cadeira?\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Método Mesa Alugada: R$ 9,90, link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+      "status": "pendente",
+      "post_id": null,
+      "dueAt": null
+    },
+    {
+      "id": "qui1-MT",
+      "video": "videos/qui1-MT.mp4",
+      "asset_id": "6b23e5bb0085a886dfab03ef",
+      "horario_nobre": false,
+      "ordem_serie": null,
+      "legenda": "5 erros que ninguém te conta na hora de montar as mesas 👀 (o 4º irrita o cliente)\n1. Não perguntar onde vai a mesa do bolo\n2. Deixar mesa em chão torto\n3. Esquecer espaço pra passar\n4. Montar sem o cliente ver\n5. Deixar cadeira suja na mesa\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+      "status": "pendente",
+      "post_id": null,
+      "dueAt": null
+    },
+    {
+      "id": "qui1-ZR",
+      "video": "videos/qui1-ZR.mp4",
+      "asset_id": "6b23e5bc5e061ca01421d57f",
+      "horario_nobre": false,
+      "ordem_serie": null,
+      "legenda": "5 coisas que você não precisa criar do zero pra alugar mesas 👀 (a 2ª economiza horas)\n1. O contrato de aluguel\n2. As mensagens pro cliente\n3. A planilha de preços\n4. A lista do que comprar primeiro\n5. O plano dos primeiros 30 dias\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Contrato, mensagens, planilha de preços e plano de 30 dias já prontos. Método Mesa Alugada 2.0: R$ 9,90, pagamento único, garantia de 7 dias. Link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+      "status": "pendente",
+      "post_id": null,
+      "dueAt": null
+    },
+    {
+      "id": "qui1-AG",
+      "video": "videos/qui1-AG.mp4",
+      "asset_id": "6b23e5bd568df911edac0c2c",
+      "horario_nobre": false,
+      "ordem_serie": null,
+      "legenda": "5 coisas pra saber antes de gastar com estoque 👀 (a 3ª muda a compra)\n1. Que festa mais tem perto de você\n2. Quanto cobram na sua região\n3. Quantos jogos dá pra começar\n4. Onde você vai guardar\n5. Como vai achar os primeiros clientes\n\nQual desses você não sabia? Comenta o número 👇\n💾 Salva pra não esquecer\n📲 Manda pra quem quer renda extra\n👉 Siga @lucrocommesas pra mais\n📘 Antes de gastar com estoque, gaste R$ 9,90: em 7 dias você sabe o que comprar, quanto cobrar e onde estão os clientes. Método Mesa Alugada 2.0, garantia de 7 dias. Link na bio.\n\n#alugueldemesas #rendaextra #mesasecadeiras #empreendedorismo #negocioproprio",
+      "status": "pendente",
+      "post_id": null,
+      "dueAt": null
     }
   ]
 }
