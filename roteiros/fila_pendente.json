@@ -976,7 +976,7 @@
   {
    "id": "sex1-CT",
    "video": "videos/sex1-CT.mp4",
-   "asset_id": null,
+   "asset_id": "6b25365982371f9ed844e3f8",
    "horario_nobre": true,
    "ordem_serie": null,
    "status": "pendente",
@@ -987,7 +987,7 @@
   {
    "id": "sex1-PE",
    "video": "videos/sex1-PE.mp4",
-   "asset_id": null,
+   "asset_id": "6b25365bee937c6edc662095",
    "horario_nobre": false,
    "ordem_serie": null,
    "status": "pendente",
@@ -998,7 +998,7 @@
   {
    "id": "sex1-LC",
    "video": "videos/sex1-LC.mp4",
-   "asset_id": null,
+   "asset_id": "6b25365cce613be17aada46f",
    "horario_nobre": false,
    "ordem_serie": null,
    "status": "pendente",
@@ -1009,7 +1009,7 @@
   {
    "id": "sex1-ST",
    "video": "videos/sex1-ST.mp4",
-   "asset_id": null,
+   "asset_id": "6b25365dee6b3406bb73d668",
    "horario_nobre": true,
    "ordem_serie": null,
    "status": "pendente",
@@ -1020,7 +1020,7 @@
   {
    "id": "sex1-ED",
    "video": "videos/sex1-ED.mp4",
-   "asset_id": null,
+   "asset_id": "6b25365fee937c6edc6620a2",
    "horario_nobre": true,
    "ordem_serie": null,
    "status": "pendente",
@@ -1031,7 +1031,7 @@
   {
    "id": "sex1-PD",
    "video": "videos/sex1-PD.mp4",
-   "asset_id": null,
+   "asset_id": "6b25366082371f9ed844e408",
    "horario_nobre": false,
    "ordem_serie": null,
    "status": "pendente",
@@ -1042,7 +1042,7 @@
   {
    "id": "sex1-CP",
    "video": "videos/sex1-CP.mp4",
-   "asset_id": null,
+   "asset_id": "6b2536610c550794646b4623",
    "horario_nobre": true,
    "ordem_serie": null,
    "status": "pendente",
@@ -1053,7 +1053,7 @@
   {
    "id": "sex1-EE",
    "video": "videos/sex1-EE.mp4",
-   "asset_id": null,
+   "asset_id": "6b2536630c550794646b4626",
    "horario_nobre": false,
    "ordem_serie": null,
    "status": "pendente",
