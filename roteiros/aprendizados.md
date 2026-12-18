@@ -1,16 +1,12 @@
 # Aprendizados — @lucrocommesas
 
-## ESTRATÉGIA ATUAL (atualizada 17/12 15h30)
-1. Temas do lado de QUEM ALUGA vencem sempre: erros de iniciante, perguntas ao cliente, onde achar clientes, primeiro estoque, capa de cadeira, contrato, datas que enchem a agenda.
-2. Formato campeão: "5 erros…" (6,6 mil) e "5 perguntas…" (3,5 mil). Produzir mais "erros/perguntas/lugares/sinais".
-3. Série "Parte N sobre alugar mesas" sempre à noite (19h–22h), uma por dia.
-4. Produto/fornecedor vai bem: capa de cadeira subiu pra 2,9 mil; cadeira de plástico 1,7 mil; decoradoras 1,6 mil.
-5. EVITAR temas de tipo de festa do lado do cliente (casamento, quintal, chuva, formatura, igreja, salão, infantil, churrasco, confraternização): 200–600.
-6. CTA de venda (R$ 9,90) no final NÃO derruba alcance (top 1, 2 e 5 tinham CTA). Manter CTA curto em ~1 de cada 2 posts.
-7. O que viraliza tem muito salvamento/compartilhamento (92 saves/70 shares no top): checklist prático. Manter "Comenta o número" + "Salva" + "Manda pra quem quer renda extra".
-8. VOLUME MENOR: máx. ~12–14 reels/dia, 50–90 min entre posts. Dia com 25 reels + 12 imagens em rajada (16/12) derrubou a tarde/noite para 130–450 views. Nunca rajada de imagens pelo Buffer.
-9. Horários: manhã 6h–10h e noite 19h–22h20 (a cada 50 min) para os temas fortes; meio do dia (11h–18h) a cada 90 min com operação/produto.
-10. Stories/imagens soltas não trazem views (40–200); foco em Reels. 10 agendados no máximo (plano grátis).
+## ESTRATÉGIA ATUAL (atualizada 18/12 07h40 — análise pedida pelo Sr. Santos: "o que funcionou replica, o que travou pare")
+1. VOLUME BAIXO: no máximo 5 reels por dia. Média por post caiu conforme o volume subiu: 13/12 3 posts = 1.795/post; 14/12 16 = 1.304; 15/12 21 = 1.121; 16/12 25 = 494; 17/12 17 = 277. Grade: 12h00, 18h30, 19h30, 20h30, 21h30 (manhã só se o dia anterior tiver ido bem).
+2. Só temas campeões de quem ALUGA/COMEÇA: "5 erros…" (6,6 mil), "5 perguntas…" (3,6 mil), onde achar clientes (3,0 mil), capa de cadeira (3,1 mil), primeiro estoque (2,2 mil), Parte N, contrato, datas, preço/cobrar.
+3. PARADO: carrosséis (77 e 124 views, 0 comentários), Stories/imagens soltas (40–110), temas de festa do lado do cliente (Natal, condomínio, chá revelação, aniversário adulto, festa de bairro, fim de ano da empresa, casamento etc.).
+4. Série Parte N: uma por dia às 20h30.
+5. CTA de venda em 2 de cada 5 posts, curto.
+6. Formato está saturando (mesmo molde ~95 vezes): no próximo lote, variar a capa (cor do texto, posição, foto diferente na abertura) mantendo o gancho "5 erros/perguntas/lugares… que ninguém te conta".
 
 ## PADRÃO DE QUALIDADE (pedido do Sr. Santos em 17/12: "faça o melhor possível, reels com extrema qualidade")
 - Renderizar 1 vídeo por vez (em paralelo dá falta de memória) e conferir duração + áudio de TODOS.
@@ -29,6 +25,7 @@
 - Próximos formatos livres: Monte seu kit, Erro ou acerto?, Complete a frase, Qual você escolheria? (não repetir Preço em 19/12)
 
 ## Histórico
+- 18/12 07h40 — Análise geral 13–17/12 (Buffer, métricas reais): queda forte de alcance por post a partir da tarde de 16/12, junto com o pico de volume (25 reels + 12 imagens). Carrosséis de 17/12 fracassaram (77/124 views, 0 coment.). Decisão: 5 reels/dia, sem carrossel/stories, só temas campeões. 18/12: 12h erros no orçamento, 18h30 cobrando barato, 19h30 perguntas que todo cliente faz, 20h30 Parte 8, 21h30 antes de gastar com estoque (CTA). Carrossel 12h30 "Quanto você cobraria" cancelado.
 - 17/12 15h30 — Métricas de vídeo do Buffer seguem paradas em 17/12 06h55 (posts de 17/12 sem dados reais; 6h=25 views é só atraso). Sem dado novo: estratégia mantida, alerta de queda da noite de 16/12 continua (Sr. Santos já avisado às 10h30). Pesquisa web: posts interativos/perguntas e carrossel com pedido de comentário na 1ª linha geram mais comentários. Agendados: carrossel 'Quanto você cobraria?' 18/12 12h30 (10 slides, sem preço inventado) e reels 18/12 6h (lugares pra comprar mesas) e 6h45 (mesas usadas). 24 reels pendentes → sem lote novo. Próxima rodada: medir os 2 carrosséis de 17/12 (comentários) e a noite de 17/12; 18/12 noite: Parte 8 + erros de orçamento/perguntas ao fornecedor/cobrando barato.
 - 17/12 11h — Revisão de qualidade do lote 17/12: IJ (itens pra alugar junto) e MT (erros na montagem) mostravam só cadeira empilhada com texto de toalha/tenda/mesa de bolo → refeitos (qui1-IJb/MTb) com fotos de festa montada; itens do IJ trocados pelos que têm foto real (toalha, capa, laço, caminho e centro de mesa). Perguntas de comentário adaptadas em todos os 12. Carrossel "6 coisas pra conferir antes de confirmar uma reserva" (8 slides) pronto na fila (car-reserva). Outra sessão agendou carrossel "isso ou aquilo" 17/12 12h15 no lugar do reel RQ (voltou pra fila).
 - 17/12 10h30 — Métricas atualizadas 09h55. Ranking (idade ≥12h): 5 erros de quem começa 6.592; 5 perguntas ao cliente 3.487; capa de cadeira 2.862 (subiu de 1,9 mil); onde achar clientes 2.740; primeiro estoque 2.147; Parte 5 1.895; datas que enchem a agenda 1.627 e contrato 1.618 (com 22–24h). ALERTA: tudo de 16/12 após 14h ficou muito abaixo — Réveillon 708, agenda 454, foto 366, desconto 357, cliente fixo 295, aumentar estoque 264, férias 250, lugares pra divulgar 224, sinal 186, Parte 6 175 (Parte 5 tinha 1,9 mil), Método 146, mesa dobrável 134. Na mesma idade (~12h), contrato/datas tinham ~900. Causa provável: volume (≈25 reels + 12 imagens em 15 min em 16/12) diluindo a distribuição; possível restrição — Sr. Santos avisado para checar Status da conta. Ação: 17/12 reduzido a 15 reels; meio do dia a cada 90 min (11h30 Status do WhatsApp, 13h peça quebrada, 14h30 começar pequeno, 16h mesa redonda/quadrada, 17h30 sinais de comprar mais) e noite a cada 50 min (19h erros ao comprar cadeiras, 19h50 perguntas antes de comprar, 20h40 Parte 7, 21h30 erros do 1º mês, 22h20 1º anúncio). Próxima rodada: medir Parte 7 e a noite de 17/12; se seguirem <300 com 12h, reduzir ainda mais (8–10/dia). Parte 8 só na noite de 18/12.
