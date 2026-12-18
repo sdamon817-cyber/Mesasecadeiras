@@ -1,0 +1,51 @@
+{
+ "semente": 503,
+ "musica": "danyvin-this-is-luxury-real-estate-634726.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "Cinco sinais que ninguém te conta de que o cliente vai dar trabalho.",
+   "destaque": 2,
+   "dur": 3.0,
+   "pos": 0.28,
+   "cor": "ciano"
+  },
+  {
+   "foto": "banco-de-imagens/jogo-mesa-preta-4-cadeiras.jpg",
+   "texto": "1. Pede desconto antes de saber o preço.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-sala.jpg",
+   "texto": "2. Não quer pagar o sinal.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-decorado-azul-mesas-capas.jpg",
+   "texto": "3. Muda a data toda hora.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/entrega-cadeiras-picape-carretinha.jpg",
+   "texto": "4. Não passa o endereço.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "5. Quer entrega sem horário.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "Manda pra quem já passou por isso.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}

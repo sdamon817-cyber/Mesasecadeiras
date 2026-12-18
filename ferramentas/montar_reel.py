@@ -16,7 +16,9 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H, FPS = 1080, 1920, 30
 FONT = "/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf"
-CORES = {"amarelo": (255, 198, 41), "verde": (56, 224, 90), "branco": (255, 255, 255)}
+CORES = {"amarelo": (255, 198, 41), "verde": (56, 224, 90), "branco": (255, 255, 255),
+         "laranja": (255, 140, 40), "ciano": (60, 210, 255), "rosa": (255, 90, 160),
+         "vermelho": (200, 30, 30), "preto": (20, 20, 20)}
 XF = 0.25  # duração do dissolve entre cenas
 
 
@@ -43,11 +45,11 @@ def fundo(foto, path):
     out.save(path, quality=92)
 
 
-def caixa_texto(texto, destaque, cor, path):
+def caixa_texto(texto, destaque, cor, path, pos=0.44, caixa=(22, 22, 22, 190), base="branco"):
     font = ImageFont.truetype(FONT, 76)
     palavras = texto.upper().split()
     n = len(palavras)
-    cores = [CORES["branco"]] * (n - destaque) + [CORES[cor]] * destaque
+    cores = [CORES[base]] * (n - destaque) + [CORES[cor]] * destaque
     maxw = 880
     linhas, atual = [], []
     d = ImageDraw.Draw(Image.new("RGB", (10, 10)))
@@ -65,15 +67,16 @@ def caixa_texto(texto, destaque, cor, path):
     bw, bh = int(larg + 2 * pad_x), int(len(linhas) * lh + 2 * pad_y)
     img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     dr = ImageDraw.Draw(img)
-    x0, y0 = (W - bw) // 2, int(H * 0.44 - bh / 2)
-    dr.rounded_rectangle((x0, y0, x0 + bw, y0 + bh), 34, fill=(22, 22, 22, 190))
+    x0, y0 = (W - bw) // 2, int(H * pos - bh / 2)
+    dr.rounded_rectangle((x0, y0, x0 + bw, y0 + bh), 34, fill=tuple(caixa))
     esp = d.textlength(" ", font=font)
     for li, l in enumerate(linhas):
         lw = d.textlength(" ".join(palavras[j] for j in l), font=font)
         x = (W - lw) / 2
         y = y0 + pad_y + li * lh - 6
         for j in l:
-            dr.text((x + 2, y + 3), palavras[j], font=font, fill=(0, 0, 0, 120))
+            if base == "branco":
+                dr.text((x + 2, y + 3), palavras[j], font=font, fill=(0, 0, 0, 120))
             dr.text((x, y), palavras[j], font=font, fill=cores[j] + (255,))
             x += d.textlength(palavras[j], font=font) + esp
     img.save(path)
@@ -158,7 +161,8 @@ def montar(roteiro, saida):
         bg = os.path.join(tmp, f"bg{i}.jpg")
         tx = os.path.join(tmp, f"tx{i}.png")
         fundo(c["foto"], bg)
-        caixa_texto(c["texto"], c.get("destaque", 2), c.get("cor", "amarelo"), tx)
+        caixa_texto(c["texto"], c.get("destaque", 2), c.get("cor", "amarelo"), tx,
+                    c.get("pos", 0.44), c.get("caixa", (22, 22, 22, 190)), c.get("base", "branco"))
         d = c.get("dur", 2.5)
         nf = int(round(d * FPS))
         zin = i % 2 == 0
