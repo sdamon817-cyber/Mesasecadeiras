@@ -104,5 +104,19 @@
  {
   "q": "lake sunrise",
   "id": 188693
+ },
+ {
+  "q": "coffee window",
+  "id": 285759,
+  "url": "https://cdn.pixabay.com/video/2025/06/13/285759_large.mp4",
+  "dur": 5,
+  "tags": "coffee, steam, window, sunrise (s21/m21-p8)"
+ },
+ {
+  "q": "sunrise sea",
+  "id": 227567,
+  "url": "https://cdn.pixabay.com/video/2024/08/20/227567_large.mp4",
+  "dur": 18,
+  "tags": "beach, waves, sunrise (s21/m21-p9)"
  }
 ]
