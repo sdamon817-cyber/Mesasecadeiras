@@ -1,0 +1,49 @@
+{
+ "semente": 823,
+ "musica": "danyvin-this-is-luxury-real-estate-634726.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-deposito.jpg",
+   "texto": "Cinco erros que ninguém te conta de quem desiste antes do primeiro cliente.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-sala.jpg",
+   "texto": "1. Esperar ter o estoque perfeito.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "2. Não contar pra ninguém que aluga.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-empilhadas-quintal.jpg",
+   "texto": "3. Achar que precisa de loja.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-empilhadas-varanda.jpg",
+   "texto": "4. Não postar foto real do estoque.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-varanda-telhado.jpg",
+   "texto": "5. Desistir na primeira semana parada.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-deposito.jpg",
+   "texto": "Não desiste antes da hora.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
