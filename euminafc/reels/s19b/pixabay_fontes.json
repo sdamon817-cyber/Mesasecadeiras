@@ -68,5 +68,33 @@
   "url": "https://cdn.pixabay.com/video/2026/02/18/335349_large.mp4",
   "dur": 10,
   "tags": "horse, animal, nature, sunset, sky, landscape, twilight, clouds, ocean, scenery, ai generated"
+ },
+ {
+  "q": "mountain sunrise",
+  "id": 241923,
+  "url": "https://cdn.pixabay.com/video/2024/11/17/241923_large.mp4",
+  "dur": 32,
+  "tags": "mountain, sunrise, golden hour (s20b/m20-p5)"
+ },
+ {
+  "q": "ocean waves",
+  "id": 360429,
+  "url": "https://cdn.pixabay.com/video/2026/06/24/360429_medium.mp4",
+  "dur": 59,
+  "tags": "sailboat, ocean, horizon (s20b/m20-l6)"
+ },
+ {
+  "q": "forest sunlight",
+  "id": 225057,
+  "url": "https://cdn.pixabay.com/video/2024/08/05/225057_large.mp4",
+  "dur": 12,
+  "tags": "forest, mist, sunbeam (s20b/m21-p6)"
+ },
+ {
+  "q": "forest sunlight",
+  "id": 258799,
+  "url": "https://cdn.pixabay.com/video/2025/02/17/258799_large.mp4",
+  "dur": 54,
+  "tags": "forest, fog, morning (s20b/m21-l7)"
  }
 ]
