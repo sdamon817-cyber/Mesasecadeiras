@@ -1,0 +1,49 @@
+{
+ "semente": 844,
+ "musica": "blesksound-lo-fi-background-648361.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem.jpg",
+   "texto": "Cinco erros que ninguém te conta com o dinheiro do aluguel.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/salao-aniversario-mesas-toalha-rosa.jpg",
+   "texto": "1. Misturar com o dinheiro de casa.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "2. Gastar tudo que entrou em dezembro.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-mesas-toalha-rosa-azul.jpg",
+   "texto": "3. Não anotar cada festa que fez.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-brancas-empilhadas-parede-branca.jpg",
+   "texto": "4. Não separar pra repor peça quebrada.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-empilhadas-quintal.jpg",
+   "texto": "5. Não guardar uma parte pra comprar mais.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem.jpg",
+   "texto": "Separa o dinheiro do negócio.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
