@@ -257,5 +257,19 @@
   "q": "city lights vertical",
   "id": 336074,
   "uso": "descartado (escuro demais, painel de LED)"
+ },
+ {
+  "q": "starry sky",
+  "id": 372041,
+  "url": "https://cdn.pixabay.com/video/2026/08/22/372041_medium.mp4",
+  "tags": "lighthouse, nightscape, starry, timelapse",
+  "uso": "m22-p23"
+ },
+ {
+  "q": "coffee sunrise",
+  "id": 218896,
+  "url": "https://cdn.pixabay.com/video/2024/06/30/218896_medium.mp4",
+  "tags": "coffee, mountain, lake, sunset",
+  "uso": "m23-p24 (marcado IA por cautela)"
  }
 ]
