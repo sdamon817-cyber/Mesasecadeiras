@@ -1,0 +1,49 @@
+{
+ "semente": 882,
+ "musica": "blesksound-american-football-633348.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-infantil-salao-painel-baloes-rosa.jpg",
+   "texto": "Cinco lugares que ninguém te conta onde estão os clientes de fevereiro.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-mesas-toalha-rosa-azul.jpg",
+   "texto": "1. Mãe da festa de volta às aulas.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-amarelo.jpg",
+   "texto": "2. Bloquinho e festa de Carnaval do bairro.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-aniversario-mesas-toalha-rosa.jpg",
+   "texto": "3. Aniversário que ficou pra depois das férias.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "4. Igreja com retiro e encontro.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-mesas-brancas-baloes-coracao.jpg",
+   "texto": "5. Família com churrasco de fim de semana.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-salao-painel-baloes-rosa.jpg",
+   "texto": "Começa a falar com eles agora.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
