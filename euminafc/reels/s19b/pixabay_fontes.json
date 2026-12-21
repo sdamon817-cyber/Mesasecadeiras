@@ -231,5 +231,31 @@
   "q": "clouds vertical",
   "id": 315533,
   "uso": "descartado (parece render/IA)"
+ },
+ {
+  "q": "ocean vertical",
+  "id": 227600,
+  "url": "https://cdn.pixabay.com/video/2024/08/20/227600_medium.mp4",
+  "tags": "full moon, sea, wave, night",
+  "uso": "m21-p20"
+ },
+ {
+  "q": "city lights vertical",
+  "id": 361492,
+  "url": "https://cdn.pixabay.com/video/2026/06/30/361492_medium.mp4",
+  "tags": "Osaka, night, cityscape",
+  "uso": "m22-p21"
+ },
+ {
+  "q": "sunset vertical",
+  "id": 133640,
+  "url": "https://cdn.pixabay.com/video/2022/10/05/133640-757816784_medium.mp4",
+  "tags": "sunset, ocean, reflection",
+  "uso": "m22-p22"
+ },
+ {
+  "q": "city lights vertical",
+  "id": 336074,
+  "uso": "descartado (escuro demais, painel de LED)"
  }
 ]
