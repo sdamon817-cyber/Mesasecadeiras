@@ -1,0 +1,49 @@
+{
+ "semente": 946,
+ "musica": "blesksound-gospel-649933.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-infantil-rosa-mesas-montadas.jpg",
+   "texto": "Cinco datas que ninguém te conta pra já anotar na agenda de 2027.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-mesas-toalha-rosa-azul.jpg",
+   "texto": "1. Aniversários da volta às aulas.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-amarelo.jpg",
+   "texto": "2. Carnaval com festa de bairro.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "3. Almoço de família na Páscoa.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/mesa-toalha-lilas-montada.jpg",
+   "texto": "4. Dia das Mães em maio.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-mesas-brancas-baloes-coracao.jpg",
+   "texto": "5. Festa junina da escola e da rua.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-rosa-mesas-montadas.jpg",
+   "texto": "Divulga um mês antes de cada data.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
