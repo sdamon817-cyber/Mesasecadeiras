@@ -42,9 +42,9 @@ def montar(r, saida):
          f"[0:v]setsar=1,split[a][b];[b]crop=8:ih:0:0,scale={W}:{TOP},boxblur=20:1[bg];"
          f"[a]scale={aw}:{TOP}[fg1];"
          f"[bg][fg1]overlay=(W-w)/2:0[top];[1:v]setsar=1[bt];[top][bt]vstack=inputs=2[st];"
-         f"color=c=0x38E05A:s={W}x10:r={FPS}:d={total:.3f}[bar];[st][bar]overlay=x='-{W}+{W}*t/{total:.3f}':y={TOP-10}:shortest=1,format=yuv420p[v];"
+         f"color=c=0x38E05A:s={W}x10:r={FPS}:d={total:.3f}[bar];[st][bar]overlay=x='-{W}+{W}*t/{total:.3f}':y={TOP-10}:shortest=1,setsar=1,format=yuv420p[v];"
          f"[2:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,volume=0.8,afade=t=in:d=0.3,afade=t=out:st={total-0.8:.3f}:d=0.8[a]",
-         "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+         "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "libx264", "-profile:v", "main", "-level", "4.0", "-g", "30", "-bf", "0", "-preset", "veryfast", "-crf", "21",
          "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", saida + ".tmp.mp4"])
     os.rename(saida + ".tmp.mp4", saida)
     return total
