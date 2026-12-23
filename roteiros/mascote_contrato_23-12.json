@@ -1,0 +1,50 @@
+{
+ "musica": "prettyjohn1-motivational-526517.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-jardim-gramado-mesas-toalha-branca.jpg",
+   "texto": "Aluga mesa sem contrato? Cuidado",
+   "destaque": 1,
+   "dur": 2.6
+  },
+  {
+   "video": "banco-de-videos/pixabay-128905.mp4",
+   "ini": 1,
+   "texto": "1. Data, horário e endereço",
+   "destaque": 1,
+   "dur": 2.2
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem.jpg",
+   "texto": "2. Cada peça e a quantidade",
+   "destaque": 1,
+   "dur": 2.2
+  },
+  {
+   "video": "banco-de-videos/pixabay-246412.mp4",
+   "ini": 1,
+   "texto": "3. Valor de peça quebrada",
+   "destaque": 2,
+   "dur": 2.2
+  },
+  {
+   "foto": "banco-de-imagens/entrega-cadeiras-picape-carretinha.jpg",
+   "texto": "4. Quem busca e quem devolve",
+   "destaque": 1,
+   "dur": 2.2
+  },
+  {
+   "video": "banco-de-videos/pixabay-200145.mp4",
+   "ini": 0.5,
+   "texto": "5. Sinal pra garantir a data",
+   "destaque": 1,
+   "dur": 2.2
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "Salva e manda pra quem aluga mesa",
+   "destaque": 3,
+   "dur": 2.6
+  }
+ ]
+}

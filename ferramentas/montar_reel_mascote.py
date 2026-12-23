@@ -2,7 +2,7 @@
 """Reel 1080x1920 com o mascote (formato 23/12, v2):
 topo 760px = mascote (loop ida-e-volta, logo na camisa) sobre fundo desfocado;
 faixa vermelha 210px com texto (destaque em verde); baixo 950px = vídeo real (Pixabay) da cena.
-roteiro = {"musica": "...mp3", "cenas": [{"video": "banco-de-videos/x.mp4", "ini": 1.0, "texto": "...", "destaque": 2, "dur": 2.5}]}
+roteiro = {"musica": "...mp3", "cenas": [{"video" ou "foto": "banco-de-videos/x.mp4", "ini": 1.0, "texto": "...", "destaque": 2, "dur": 2.5}]}
 Uso: python3 montar_reel_mascote.py roteiro.json saida.mp4"""
 import json, os, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -24,8 +24,11 @@ def montar(r, saida):
     for i, c in enumerate(r["cenas"]):
         d = c.get("dur", 2.5); fx = os.path.join(tmp, f"f{i}.png"); _faixa(c["texto"], c.get("destaque", 2), fx)
         s = os.path.join(tmp, f"s{i}.mp4")
-        z = f"1.0+0.05*t/{d}" if i % 2 == 0 else f"1.05-0.05*t/{d}"
-        run(["ffmpeg", "-y", "-ss", str(c.get("ini", 0)), "-i", os.path.join(RAIZ, c["video"]), "-loop", "1", "-i", fx, "-filter_complex",
+        k = 0.10 if c.get("foto") else 0.05
+        z = f"1.0+{k}*t/{d}" if i % 2 == 0 else f"{1+k}-{k}*t/{d}"
+        src = (["-loop", "1", "-framerate", str(FPS), "-i", os.path.join(RAIZ, c["foto"])] if c.get("foto")
+               else ["-ss", str(c.get("ini", 0)), "-i", os.path.join(RAIZ, c["video"])])
+        run(["ffmpeg", "-y", *src, "-loop", "1", "-i", fx, "-filter_complex",
              f"[0]fps={FPS},scale={W}:{BOT}:force_original_aspect_ratio=increase,crop={W}:{BOT},"
              f"scale=w='trunc({W}*({z})/2)*2':h='trunc({BOT}*({z})/2)*2':eval=frame,crop={W}:{BOT},setsar=1,"
              f"eq=saturation=1.12:contrast=1.04[b];color=c=black:s={W}x{H-TOP}:r={FPS}:d={d}[cv];[cv][b]overlay=0:{BAND}[cb];"
