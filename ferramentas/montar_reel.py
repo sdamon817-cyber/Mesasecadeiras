@@ -45,6 +45,23 @@ def fundo(foto, path):
     out.save(path, quality=92)
 
 
+def fundo_dividido(foto1, foto2, path):
+    """Tela dividida (quebra de padrão): foto1 em cima, foto2 embaixo, linha fina no meio."""
+    S = 1.5
+    w, h = int(W * S), int(H * S)
+    def cover(img, ww, hh):
+        img = Image.open(img).convert("RGB")
+        k = max(ww / img.width, hh / img.height)
+        img = img.resize((math.ceil(img.width * k), math.ceil(img.height * k)), Image.LANCZOS)
+        x, y = (img.width - ww) // 2, (img.height - hh) // 2
+        return img.crop((x, y, x + ww, y + hh))
+    out = Image.new("RGB", (w, h))
+    out.paste(cover(foto1, w, h // 2), (0, 0))
+    out.paste(cover(foto2, w, h - h // 2), (0, h // 2))
+    ImageDraw.Draw(out).rectangle((0, h // 2 - 4, w, h // 2 + 4), fill=(255, 255, 255))
+    out.save(path, quality=92)
+
+
 def caixa_texto(texto, destaque, cor, path, pos=0.44, caixa=(22, 22, 22, 190), base="branco"):
     font = ImageFont.truetype(FONT, 76)
     palavras = texto.upper().split()
@@ -160,13 +177,23 @@ def montar(roteiro, saida):
     for i, c in enumerate(cenas):
         bg = os.path.join(tmp, f"bg{i}.jpg")
         tx = os.path.join(tmp, f"tx{i}.png")
-        fundo(c["foto"], bg)
+        # quebra de padrão (aprendido 23/12): com "quebra": true no roteiro, os itens pares
+        # (cenas 2, 4…) viram tela dividida com a foto da próxima cena embaixo; capa e CTA ficam cheias.
+        split = c.get("foto2")
+        if not split and roteiro.get("quebra") and 0 < i < len(cenas) - 1 and i % 2 == 0:
+            split = cenas[i + 1]["foto"]
+        if split:
+            fundo_dividido(c["foto"], split, bg)
+        else:
+            fundo(c["foto"], bg)
         caixa_texto(c["texto"], c.get("destaque", 2), c.get("cor", "amarelo"), tx,
-                    c.get("pos", 0.44), c.get("caixa", (22, 22, 22, 190)), c.get("base", "branco"))
+                    c.get("pos", 0.5 if split else 0.44), c.get("caixa", (22, 22, 22, 190)), c.get("base", "branco"))
         d = c.get("dur", 2.5)
         nf = int(round(d * FPS))
         zin = i % 2 == 0
         z = f"1+0.10*on/{nf}" if zin else f"1.10-0.10*on/{nf}"
+        if split:
+            z = f"1+0.04*on/{nf}"
         seg = os.path.join(tmp, f"s{i}.mp4")
         run(["ffmpeg", "-y", "-loop", "1", "-i", bg, "-loop", "1", "-i", tx,
              "-filter_complex",
