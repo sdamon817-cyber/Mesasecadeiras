@@ -1,0 +1,50 @@
+{
+ "musica": "blesksound-rap-beat-638268.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-coloridas-sala.jpg",
+   "texto": "5 peças que ninguém te conta que ficam paradas no estoque",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "video": "banco-de-videos/pixabay-128905.mp4",
+   "ini": 1,
+   "texto": "1. Cadeira de cor diferente das outras",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-aniversario-mesas-toalha-rosa.jpg",
+   "texto": "2. Mesa grande demais pra quintal pequeno",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "video": "banco-de-videos/pixabay-200140.mp4",
+   "ini": 0.5,
+   "texto": "3. Toalha de cor da moda que passou",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem.jpg",
+   "texto": "4. Capa de cadeira de um modelo só",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "video": "banco-de-videos/pixabay-246411.mp4",
+   "ini": 1,
+   "texto": "5. Cadeira mais cara que ninguém pede",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "Salva e manda pra quem aluga mesa",
+   "destaque": 3,
+   "dur": 2.5
+  }
+ ]
+}

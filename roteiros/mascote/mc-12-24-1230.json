@@ -1,0 +1,50 @@
+{
+ "musica": "blesksound-rap-beat-638268.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "5 festas que ninguém te conta que alugam mais cadeiras",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "video": "banco-de-videos/pixabay-246411.mp4",
+   "ini": 1,
+   "texto": "1. Aniversário de família grande no quintal",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-capas-cadeira-laco-vermelho.jpg",
+   "texto": "2. Batizado com almoço depois",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "video": "banco-de-videos/pixabay-200145.mp4",
+   "ini": 0.5,
+   "texto": "3. Encontro e retiro de igreja",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-mesas-brancas-baloes-coracao.jpg",
+   "texto": "4. Festa de criança no salão",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "video": "banco-de-videos/pixabay-372567.mp4",
+   "ini": 1,
+   "texto": "5. Churrasco de firma no fim de semana",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-salao-painel-baloes-rosa.jpg",
+   "texto": "Salva e manda pra quem aluga mesa",
+   "destaque": 3,
+   "dur": 2.5
+  }
+ ]
+}
