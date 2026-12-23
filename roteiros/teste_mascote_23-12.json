@@ -1,0 +1,47 @@
+{
+ "musica": "prettyjohn1-motivational-526517.mp3",
+ "cenas": [
+  {
+   "video": "banco-de-videos/pixabay-128905.mp4",
+   "ini": 1,
+   "texto": "Seu cliente não quer só cadeira",
+   "destaque": 2,
+   "dur": 2.8
+  },
+  {
+   "video": "banco-de-videos/pixabay-200140.mp4",
+   "ini": 0.5,
+   "texto": "Ele quer a festa pronta",
+   "destaque": 2,
+   "dur": 2.6
+  },
+  {
+   "video": "banco-de-videos/pixabay-200145.mp4",
+   "ini": 0.5,
+   "texto": "Mesa com toalha e centro de mesa",
+   "destaque": 3,
+   "dur": 2.6
+  },
+  {
+   "video": "banco-de-videos/pixabay-246411.mp4",
+   "ini": 1,
+   "texto": "O salão todo montado",
+   "destaque": 2,
+   "dur": 2.6
+  },
+  {
+   "video": "banco-de-videos/pixabay-372567.mp4",
+   "ini": 1,
+   "texto": "Cada detalhe a mais vira valor na nota",
+   "destaque": 3,
+   "dur": 2.6
+  },
+  {
+   "video": "banco-de-videos/pixabay-246412.mp4",
+   "ini": 1,
+   "texto": "Ofereça o pacote completo e fature mais",
+   "destaque": 2,
+   "dur": 2.8
+  }
+ ]
+}
