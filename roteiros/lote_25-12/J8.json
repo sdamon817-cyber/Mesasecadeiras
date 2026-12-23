@@ -1,0 +1,49 @@
+{
+ "semente": 967,
+ "musica": "blesksound-rap-beat-638268.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "Cinco clientes que ninguém te conta que mais te indicam.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-salao-painel-baloes-rosa.jpg",
+   "texto": "1. A mãe que faz festa de criança todo ano.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-decorado-azul-mesas-capas.jpg",
+   "texto": "2. A decoradora que monta festas no bairro.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "3. O pessoal da igreja.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "4. A dona do salão de festas.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-amarelo.jpg",
+   "texto": "5. A família que faz churrasco todo mês.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "Trata bem quem indica.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}

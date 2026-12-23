@@ -1,0 +1,49 @@
+{
+ "semente": 966,
+ "musica": "blesksound-gospel-649933.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/salao-festa-mesa-comprida-toalha-pink.jpg",
+   "texto": "Cinco coisas que ninguém te conta que dá pra deixar pronto antes do primeiro cliente.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/jogo-mesa-preta-4-cadeiras.jpg",
+   "texto": "1. Modelo de contrato pra só preencher.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-capas-azul-marinho.jpg",
+   "texto": "2. Mensagem de orçamento pronta.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/jogo-mesa-cinza-4-cadeiras.jpg",
+   "texto": "3. Lista de preços por peça.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-brancas-empilhadas-parede-branca.jpg",
+   "texto": "4. Recibo pra imprimir.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-capas-cadeira-laco-vermelho.jpg",
+   "texto": "5. Fotos do estoque montado.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-festa-mesa-comprida-toalha-pink.jpg",
+   "texto": "Pronto antes, fecha mais rápido.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "semente": 961,
+ "musica": "blesksound-lo-fi-background-648361.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-infantil-mesas-toalha-rosa-azul.jpg",
+   "texto": "Cinco lugares que ninguém te conta onde estão os clientes de março.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-salao-painel-baloes-rosa.jpg",
+   "texto": "1. Aniversário de criança na volta às aulas.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/mesa-toalha-lilas-montada.jpg",
+   "texto": "2. Almoço do Dia da Mulher com as amigas.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "3. Almoço de família antes da Páscoa.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "4. Encontro de igreja no começo do ano.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "5. Churrasco de aniversário no quintal.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-mesas-toalha-rosa-azul.jpg",
+   "texto": "Divulga antes da data chegar.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
