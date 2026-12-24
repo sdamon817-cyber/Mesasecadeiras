@@ -1,0 +1,50 @@
+{
+ "musica": "prettyjohn1-motivational-526517.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-deposito.jpg",
+   "texto": "5 erros que ninguém te conta na hora de repor o estoque",
+   "destaque": 2,
+   "dur": 2.2
+  },
+  {
+   "video": "banco-de-videos/pixabay-372567.mp4",
+   "ini": 1,
+   "texto": "1. Comprar modelo diferente do que já tem",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-salao-painel-baloes-rosa.jpg",
+   "texto": "2. Repor sem saber o que mais sai",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "video": "banco-de-videos/pixabay-246412.mp4",
+   "ini": 1,
+   "texto": "3. Comprar no impulso por promoção",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/salao-aniversario-mesas-toalha-rosa.jpg",
+   "texto": "4. Não separar o dinheiro da reposição",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "video": "banco-de-videos/pixabay-360167.mp4",
+   "ini": 0.5,
+   "texto": "5. Comprar cadeira sem testar",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/entrega-cadeiras-picape-carretinha.jpg",
+   "texto": "Salva e manda pra quem aluga mesa",
+   "destaque": 3,
+   "dur": 1.8
+  }
+ ]
+}

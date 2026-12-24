@@ -1,0 +1,50 @@
+{
+ "musica": "blesksound-rap-beat-638268.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/salao-decorado-azul-mesas-capas.jpg",
+   "texto": "5 coisas que ninguém te conta que dá pra deixar pronto antes do primeiro cliente",
+   "destaque": 2,
+   "dur": 2.2
+  },
+  {
+   "video": "banco-de-videos/pixabay-128905.mp4",
+   "ini": 1,
+   "texto": "1. Modelo de contrato pra só preencher",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/salao-aniversario-mesas-toalha-rosa.jpg",
+   "texto": "2. Mensagem de orçamento pronta",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "video": "banco-de-videos/pixabay-200140.mp4",
+   "ini": 0.5,
+   "texto": "3. Lista de preços por peça",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem.jpg",
+   "texto": "4. Recibo pra imprimir",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "video": "banco-de-videos/pixabay-246411.mp4",
+   "ini": 1,
+   "texto": "5. Fotos do estoque montado",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "Salva e manda pra quem aluga mesa",
+   "destaque": 3,
+   "dur": 1.8
+  }
+ ]
+}

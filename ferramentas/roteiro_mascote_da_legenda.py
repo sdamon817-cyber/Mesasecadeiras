@@ -13,12 +13,15 @@ t = open(sys.argv[1]).read(); lines = t.split("\n"); k = int(sys.argv[4]) if len
 hook = re.sub(r"\s*👀.*", "", lines[0]).strip()
 items = [re.sub(r"^\d\.\s*", "", l).strip() for l in lines if re.match(r"^\d\.", l)][:5]
 capa = sys.argv[3] if len(sys.argv) > 3 else FOTOS[k % len(FOTOS)]
-cen = [{"foto": B + capa + ".jpg", "texto": hook, "destaque": 2, "dur": 3.0}]
+import os
+CURTO = os.environ.get("CURTO") == "1"
+DH, DI, DC = (2.2, 1.8, 1.8) if CURTO else (3.0, 2.3, 2.5)
+cen = [{"foto": B + capa + ".jpg", "texto": hook, "destaque": 2, "dur": DH}]
 for i, it in enumerate(items):
     if i % 2 == 0:
-        c, ini = CLIPS[(k * 3 + i // 2) % len(CLIPS)]; cen.append({"video": V + c + ".mp4", "ini": ini, "texto": f"{i+1}. {it}", "destaque": 2, "dur": 2.3})
+        c, ini = CLIPS[(k * 3 + i // 2) % len(CLIPS)]; cen.append({"video": V + c + ".mp4", "ini": ini, "texto": f"{i+1}. {it}", "destaque": 2, "dur": DI})
     else:
-        cen.append({"foto": B + FOTOS[(k * 2 + i) % len(FOTOS)] + ".jpg", "texto": f"{i+1}. {it}", "destaque": 2, "dur": 2.3})
-cen.append({"foto": B + FOTOS[(k * 2 + 7) % len(FOTOS)] + ".jpg", "texto": "Salva e manda pra quem aluga mesa", "destaque": 3, "dur": 2.5})
+        cen.append({"foto": B + FOTOS[(k * 2 + i) % len(FOTOS)] + ".jpg", "texto": f"{i+1}. {it}", "destaque": 2, "dur": DI})
+cen.append({"foto": B + FOTOS[(k * 2 + 7) % len(FOTOS)] + ".jpg", "texto": "Salva e manda pra quem aluga mesa", "destaque": 3, "dur": DC})
 mus = ["prettyjohn1-motivational-526517.mp3", "blesksound-rap-beat-638268.mp3"][k % 2]
 json.dump({"musica": mus, "cenas": cen}, open(sys.argv[2], "w"), ensure_ascii=False, indent=1)

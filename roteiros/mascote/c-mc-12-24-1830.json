@@ -1,0 +1,50 @@
+{
+ "musica": "prettyjohn1-motivational-526517.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "5 datas que ninguém te conta que o cliente esquece de marcar",
+   "destaque": 2,
+   "dur": 2.2
+  },
+  {
+   "video": "banco-de-videos/pixabay-360167.mp4",
+   "ini": 0.5,
+   "texto": "1. Dia e hora da entrega",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "2. Dia e hora da retirada",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "video": "banco-de-videos/pixabay-128905.mp4",
+   "ini": 1,
+   "texto": "3. Até que horas a mesa fica",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-capas-cadeira-laco-vermelho.jpg",
+   "texto": "4. Se é feriado ou fim de semana",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "video": "banco-de-videos/pixabay-200140.mp4",
+   "ini": 0.5,
+   "texto": "5. Prazo pra devolver peça quebrada",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-amarelo.jpg",
+   "texto": "Salva e manda pra quem aluga mesa",
+   "destaque": 3,
+   "dur": 1.8
+  }
+ ]
+}
