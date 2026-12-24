@@ -1,0 +1,49 @@
+{
+ "musica": "blesksound-rap-beat-638268.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-jardim-gramado-mesas-toalha-branca.jpg",
+   "texto": "5 coisas pra deixar pronto antes do 1º cliente",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "video": "banco-de-videos/pixabay-372567.mp4",
+   "ini": 1,
+   "texto": "1. Modelo de contrato pra só preencher",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-amarelo.jpg",
+   "texto": "2. Mensagem de orçamento pronta",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "video": "banco-de-videos/pixabay-246412.mp4",
+   "ini": 1,
+   "texto": "3. Lista de preços por peça",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-salao-painel-baloes-rosa.jpg",
+   "texto": "4. Recibo pra imprimir",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "texto": "5. Fotos do estoque montado",
+   "destaque": 2,
+   "dur": 2.3,
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg"
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem.jpg",
+   "texto": "Salva e manda pra quem aluga mesa",
+   "destaque": 3,
+   "dur": 2.5
+  }
+ ]
+}

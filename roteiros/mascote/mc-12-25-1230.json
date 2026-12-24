@@ -1,0 +1,50 @@
+{
+ "musica": "prettyjohn1-motivational-526517.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-deposito.jpg",
+   "texto": "5 coisas pra fazer em janeiro antes da agenda encher",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "video": "banco-de-videos/pixabay-246411.mp4",
+   "ini": 1,
+   "texto": "1. Limpar e revisar todas as cadeiras",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "2. Postar fotos das festas de dezembro",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "video": "banco-de-videos/pixabay-200145.mp4",
+   "ini": 0.5,
+   "texto": "3. Avisar clientes antigos que tem data livre",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-empilhadas-quintal.jpg",
+   "texto": "4. Repor a peça que mais faltou em dezembro",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "video": "banco-de-videos/pixabay-372567.mp4",
+   "ini": 1,
+   "texto": "5. Deixar o preço de 2027 definido",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-amarelo.jpg",
+   "texto": "Salva e manda pra quem aluga mesa",
+   "destaque": 3,
+   "dur": 2.5
+  }
+ ]
+}
