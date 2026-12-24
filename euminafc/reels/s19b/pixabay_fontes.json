@@ -306,5 +306,27 @@
   "url": "https://cdn.pixabay.com/ (medium)",
   "tags": "nightscape, rice terrace, milky-way, stars",
   "uso": "m25-p29"
+ },
+ {
+  "q": "sunrise sea",
+  "id": 286272,
+  "url": "https://cdn.pixabay.com/ (medium)",
+  "tags": "sunset, sun, water, sea, horizon, wave",
+  "uso": "m26-p30"
+ },
+ {
+  "q": "calm ocean night",
+  "id": 372255,
+  "url": "https://cdn.pixabay.com/ (medium)",
+  "tags": "ocean, moonlight, moon, night, stars, milkyway",
+  "uso": "m26-p31",
+  "ai_suspeito": true
+ },
+ {
+  "q": "sunrise clouds",
+  "id": 175495,
+  "url": "descartado",
+  "tags": "sunrise, aerial, fog",
+  "uso": "descartado (imagem lavada)"
  }
 ]
