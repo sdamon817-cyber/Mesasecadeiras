@@ -1,0 +1,50 @@
+{
+ "musica": "prettyjohn1-motivational-526517.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-jardim-gramado-mesas-toalha-branca.jpg",
+   "texto": "5 erros de quem aluga mesa sem contrato",
+   "destaque": 2,
+   "dur": 2.2
+  },
+  {
+   "video": "banco-de-videos/pixabay-128905.mp4",
+   "ini": 1,
+   "texto": "1. Alugar sem contrato assinado",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem.jpg",
+   "texto": "2. Não anotar o estado da peça na entrega",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "video": "banco-de-videos/pixabay-200140.mp4",
+   "ini": 0.5,
+   "texto": "3. Não cobrar o sinal antes de reservar",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/entrega-cadeiras-picape-carretinha.jpg",
+   "texto": "4. Aceitar a data sem confirmar a montagem",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "video": "banco-de-videos/pixabay-246411.mp4",
+   "ini": 1,
+   "texto": "5. Não guardar o comprovante da entrega",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-capas-cadeira-laco-vermelho.jpg",
+   "texto": "Salva e manda pra quem aluga mesa",
+   "destaque": 3,
+   "dur": 1.8
+  }
+ ]
+}

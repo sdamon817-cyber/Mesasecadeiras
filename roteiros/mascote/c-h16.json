@@ -1,0 +1,50 @@
+{
+ "musica": "prettyjohn1-motivational-526517.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "5 coisas que ninguém te conta sobre cliente que volta",
+   "destaque": 2,
+   "dur": 2.2
+  },
+  {
+   "video": "banco-de-videos/pixabay-246412.mp4",
+   "ini": 1,
+   "texto": "1. Entregar no horário combinado",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-mesas-brancas-baloes-coracao.jpg",
+   "texto": "2. Devolver a peça limpa e no lugar",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "video": "banco-de-videos/pixabay-360167.mp4",
+   "ini": 0.5,
+   "texto": "3. Responder rápido no WhatsApp",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-amarelo.jpg",
+   "texto": "4. Cobrar justo e deixar combinado por escrito",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "video": "banco-de-videos/pixabay-128905.mp4",
+   "ini": 1,
+   "texto": "5. Mandar lembrete antes da data",
+   "destaque": 2,
+   "dur": 1.8
+  },
+  {
+   "foto": "banco-de-imagens/salao-aniversario-mesas-toalha-rosa.jpg",
+   "texto": "Salva e manda pra quem aluga mesa",
+   "destaque": 3,
+   "dur": 1.8
+  }
+ ]
+}
