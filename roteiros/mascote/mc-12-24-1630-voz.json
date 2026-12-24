@@ -1,0 +1,51 @@
+{
+ "musica": "blesksound-lo-fi-background-648361.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/salao-festa-mesa-comprida-toalha-pink.jpg",
+   "texto": "5 coisas que ninguém te conta pra mandar junto com o orçamento",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "video": "banco-de-videos/pixabay-372567.mp4",
+   "ini": 1,
+   "texto": "1. Foto da mesa montada em outra festa",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-salao-painel-baloes-rosa.jpg",
+   "texto": "2. Lista do que está incluso no valor",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "video": "banco-de-videos/pixabay-246412.mp4",
+   "ini": 1,
+   "texto": "3. Prazo pra confirmar a reserva",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-aniversario-mesas-toalha-rosa.jpg",
+   "texto": "4. Print de avaliação de um cliente real",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "video": "banco-de-videos/pixabay-360167.mp4",
+   "ini": 0.5,
+   "texto": "5. Valor do sinal e forma de pagamento",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/entrega-cadeiras-picape-carretinha.jpg",
+   "texto": "Salva e manda pra quem aluga mesa",
+   "destaque": 3,
+   "dur": 2.5
+  }
+ ],
+ "narracao": "narracao/n3.mp3"
+}

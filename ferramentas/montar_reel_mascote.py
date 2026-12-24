@@ -18,11 +18,16 @@ def run(c):
     p = subprocess.run(c, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
     if p.returncode: sys.exit(p.stderr.decode()[-1500:])
 
+def dur_audio(p):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout)
+
 def montar(r, saida):
     mra.BAND = BAND
     tmp = tempfile.mkdtemp(prefix="rmc_"); segs = []; total = 0
+    narr = os.path.join(RAIZ, r["narracao"]) if r.get("narracao") else None
+    k_dur = dur_audio(narr) / sum(c.get("dur", 2.5) for c in r["cenas"]) if narr else 1.0
     for i, c in enumerate(r["cenas"]):
-        d = c.get("dur", 2.5); fx = os.path.join(tmp, f"f{i}.png"); _faixa(c["texto"], c.get("destaque", 2), fx)
+        d = c.get("dur", 2.5) * k_dur; fx = os.path.join(tmp, f"f{i}.png"); _faixa(c["texto"], c.get("destaque", 2), fx)
         s = os.path.join(tmp, f"s{i}.mp4")
         k = 0.10 if c.get("foto") else 0.05
         z = f"1.0+{k}*t/{d}" if i % 2 == 0 else f"{1+k}-{k}*t/{d}"
@@ -37,16 +42,22 @@ def montar(r, saida):
         os.rename(s + ".tmp.mp4", s); segs.append(s); total += d
     lst = os.path.join(tmp, "l.txt"); open(lst, "w").write("".join(f"file '{s}'\n" for s in segs))
     baixo = os.path.join(tmp, "baixo.mp4"); run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", baixo])
+    if narr:
+        total = dur_audio(narr)
+        print("narração", round(total, 2), "s")
     info = {m["arquivo"]: m for m in json.load(open(os.path.join(RAIZ, "musicas", "musicas.json")))}
     mus = r.get("musica", "prettyjohn1-motivational-526517.mp3"); off = info.get(mus, {}).get("offset_s", 0)
     aw = int(round(720 * TOP / 690 / 2)) * 2
-    run(["ffmpeg", "-y", "-stream_loop", "-1", "-i", AV, "-i", baixo, "-ss", str(off), "-i", os.path.join(RAIZ, "musicas", mus),
+    extra = ["-i", narr] if narr else []
+    fa = (f"[2:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,volume=0.12[m];[3:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,volume=1.3[n];[m][n]amix=inputs=2:duration=first:normalize=0,afade=t=out:st={total-0.8:.3f}:d=0.8[a]" if narr
+          else f"[2:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,volume=0.8,afade=t=in:d=0.3,afade=t=out:st={total-0.8:.3f}:d=0.8[a]")
+    run(["ffmpeg", "-y", "-stream_loop", "-1", "-i", AV, "-i", baixo, "-ss", str(off), "-i", os.path.join(RAIZ, "musicas", mus), *extra,
          "-filter_complex",
          f"[0:v]setsar=1,split[a][b];[b]crop=8:ih:0:0,scale={W}:{TOP},boxblur=20:1[bg];"
          f"[a]scale={aw}:{TOP}[fg1];"
          f"[bg][fg1]overlay=(W-w)/2:0[top];[1:v]setsar=1[bt];[top][bt]vstack=inputs=2[st];"
          f"color=c=0x38E05A:s={W}x10:r={FPS}:d={total:.3f}[bar];[st][bar]overlay=x='-{W}+{W}*t/{total:.3f}':y={TOP-10}:shortest=1,setsar=1,format=yuv420p[v];"
-         f"[2:a]atrim=0:{total:.3f},asetpts=PTS-STARTPTS,volume=0.8,afade=t=in:d=0.3,afade=t=out:st={total-0.8:.3f}:d=0.8[a]",
+         + fa + ",",
          "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "libx264", "-profile:v", "main", "-level", "4.0", "-g", "30", "-bf", "0", "-preset", "veryfast", "-crf", "21",
          "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", saida + ".tmp.mp4"])
     os.rename(saida + ".tmp.mp4", saida)
