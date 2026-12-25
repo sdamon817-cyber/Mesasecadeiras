@@ -1,0 +1,49 @@
+{
+ "semente": 1006,
+ "musica": "blesksound-rap-beat-638268.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-quintal-mesas-brancas-baloes-coracao.jpg",
+   "texto": "Cinco pessoas que ninguém te conta pra avisar que você começou a alugar mesas.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "1. Os vizinhos da sua rua.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "2. O pessoal da igreja.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-decorado-azul-mesas-capas.jpg",
+   "texto": "3. As decoradoras do bairro.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "4. O dono do salão de festas.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/mesa-toalha-lilas-montada.jpg",
+   "texto": "5. Os colegas do trabalho.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-mesas-brancas-baloes-coracao.jpg",
+   "texto": "Quem sabe que você aluga, indica.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}

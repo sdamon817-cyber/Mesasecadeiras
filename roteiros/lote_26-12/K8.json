@@ -1,0 +1,49 @@
+{
+ "semente": 1007,
+ "musica": "blesksound-american-football-633348.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/salao-festa-mesa-comprida-toalha-pink.jpg",
+   "texto": "Cinco respostas que ninguém te conta pra quando o cliente some depois do orçamento.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/jogo-mesa-preta-4-cadeiras.jpg",
+   "texto": "1. Ficou alguma dúvida no orçamento?",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-capas-cadeira-laco-vermelho.jpg",
+   "texto": "2. Quer que eu mande fotos das peças?",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/jogo-mesa-cinza-4-cadeiras.jpg",
+   "texto": "3. Posso montar um orçamento menor.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-amarelo.jpg",
+   "texto": "4. Sua data ainda está livre na agenda.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "5. Te mando o contrato pra você ver.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-festa-mesa-comprida-toalha-pink.jpg",
+   "texto": "Uma mensagem educada salva a venda.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "semente": 1001,
+ "musica": "the_mountain-jazz-lounge-645579.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-capas-azul-marinho.jpg",
+   "texto": "Cinco coisas que ninguém te conta que o WhatsApp Business faz de graça.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-rosa-mesas-montadas.jpg",
+   "texto": "1. Catálogo com fotos das suas peças.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-festa-mesa-comprida-toalha-pink.jpg",
+   "texto": "2. Respostas rápidas pro orçamento.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-mesas-brancas-baloes-coracao.jpg",
+   "texto": "3. Mensagem automática quando você não pode responder.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "4. Etiquetas pra separar cliente novo e fechado.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-amarelo.jpg",
+   "texto": "5. Saudação pra quem chama pela primeira vez.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-capas-azul-marinho.jpg",
+   "texto": "Configura uma vez, usa o ano todo.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
