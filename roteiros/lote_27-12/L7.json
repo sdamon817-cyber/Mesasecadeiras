@@ -1,0 +1,49 @@
+{
+ "semente": 1006,
+ "musica": "blesksound-rap-beat-638268.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-amarelo.jpg",
+   "texto": "Cinco festas que ninguém te conta que acontecem toda semana do ano.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-mesas-toalha-rosa-azul.jpg",
+   "texto": "1. Aniversário de criança.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "2. Churrasco de família no fim de semana.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "3. Culto e evento de igreja.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-mesas-brancas-baloes-coracao.jpg",
+   "texto": "4. Chá de bebê e chá de panela.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "5. Reunião de condomínio e de empresa.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-amarelo.jpg",
+   "texto": "Festa não tem temporada, tem agenda.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "semente": 1000,
+ "musica": "prettyjohn1-motivational-526517.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "Cinco sinais que ninguém te conta de que dá pra começar a alugar mesas agora.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-mesas-brancas-baloes-coracao.jpg",
+   "texto": "1. Todo mês tem festa na sua rua.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-empilhadas-varanda.jpg",
+   "texto": "2. Os conhecidos já te pedem cadeira emprestada.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-mesas-cadeiras-garagem.jpg",
+   "texto": "3. Você tem espaço pra guardar o estoque.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/entrega-cadeiras-picape-carretinha.jpg",
+   "texto": "4. Tem como levar as peças até o cliente.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-gramado-mesas-toalha-branca.jpg",
+   "texto": "5. Pouca gente aluga no seu bairro.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "Começa pequeno, mas começa certo.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}

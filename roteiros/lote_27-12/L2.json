@@ -1,0 +1,49 @@
+{
+ "semente": 1001,
+ "musica": "the_mountain-jazz-lounge-645579.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-deposito.jpg",
+   "texto": "Cinco erros que ninguém te conta que fazem quem aluga mesas desistir.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/jogo-mesa-preta-4-cadeiras.jpg",
+   "texto": "1. Querer lucro alto já no primeiro mês.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "2. Parar de divulgar quando a agenda esvazia.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/jogo-mesa-cinza-4-cadeiras.jpg",
+   "texto": "3. Cobrar barato e trabalhar no prejuízo.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-brancas-empilhadas-parede-branca.jpg",
+   "texto": "4. Não guardar as peças do jeito certo.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-aniversario-mesas-toalha-rosa.jpg",
+   "texto": "5. Fazer tudo sem contrato e sem anotação.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-deposito.jpg",
+   "texto": "Quem ajusta, continua.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}

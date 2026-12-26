@@ -1,0 +1,49 @@
+{
+ "semente": 1004,
+ "musica": "blesksound-gospel-649933.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "Cinco empresas que ninguém te conta que alugam mesas e cadeiras.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-rosa-mesas-montadas.jpg",
+   "texto": "1. Buffets que fazem festa em casa.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "2. Escolas em festa junina e formatura.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-decorado-azul-mesas-capas.jpg",
+   "texto": "3. Decoradoras que montam a festa toda.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-aniversario-mesas-toalha-rosa.jpg",
+   "texto": "4. Salões de festa sem estoque próprio.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-festa-mesa-comprida-toalha-pink.jpg",
+   "texto": "5. Lojas que fazem evento de lançamento.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "Um cliente empresa aluga de novo.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
