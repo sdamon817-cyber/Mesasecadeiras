@@ -1,0 +1,49 @@
+{
+ "semente": 1006,
+ "musica": "blesksound-gospel-649933.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-jardim-capas-cadeira-laco-vermelho.jpg",
+   "texto": "Cinco festas que ninguém te conta que o cliente reserva com meses de antecedência.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-capas-cadeira-laco-vermelho.jpg",
+   "texto": "1. Casamento.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/cadeiras-numeradas-salao-evento.jpg",
+   "texto": "2. Formatura.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-decorado-azul-mesas-capas.jpg",
+   "texto": "3. Festa de 15 anos.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-mesas-brancas-baloes-coracao.jpg",
+   "texto": "4. Almoço de Dia das Mães.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "5. Confraternização de fim de ano.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-capas-cadeira-laco-vermelho.jpg",
+   "texto": "Quem aparece cedo, fecha primeiro.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
