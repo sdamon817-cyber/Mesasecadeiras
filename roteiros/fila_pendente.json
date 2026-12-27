@@ -1754,7 +1754,7 @@
     {
       "id": "seg28-M1",
       "video": "videos/seg28-M1.mp4",
-      "asset_id": null,
+      "asset_id": "6b3087406744d51de747ac60",
       "horario_nobre": false,
       "ordem_serie": null,
       "status": "pendente",
@@ -1763,7 +1763,7 @@
     {
       "id": "seg28-M2",
       "video": "videos/seg28-M2.mp4",
-      "asset_id": null,
+      "asset_id": "6b3087418612112007fe191d",
       "horario_nobre": false,
       "ordem_serie": null,
       "status": "pendente",
@@ -1772,7 +1772,7 @@
     {
       "id": "seg28-M3",
       "video": "videos/seg28-M3.mp4",
-      "asset_id": null,
+      "asset_id": "6b308742060acb19829bd836",
       "horario_nobre": false,
       "ordem_serie": null,
       "status": "pendente",
@@ -1781,7 +1781,7 @@
     {
       "id": "seg28-M4",
       "video": "videos/seg28-M4.mp4",
-      "asset_id": null,
+      "asset_id": "6b30874490bc669853572863",
       "horario_nobre": false,
       "ordem_serie": null,
       "status": "pendente",
@@ -1790,7 +1790,7 @@
     {
       "id": "seg28-M5",
       "video": "videos/seg28-M5.mp4",
-      "asset_id": null,
+      "asset_id": "6b308745065091f2aa016621",
       "horario_nobre": false,
       "ordem_serie": null,
       "status": "pendente",
@@ -1799,7 +1799,7 @@
     {
       "id": "seg28-M6",
       "video": "videos/seg28-M6.mp4",
-      "asset_id": null,
+      "asset_id": "6b308746a681f851eb62e443",
       "horario_nobre": false,
       "ordem_serie": null,
       "status": "pendente",
@@ -1808,7 +1808,7 @@
     {
       "id": "seg28-M7",
       "video": "videos/seg28-M7.mp4",
-      "asset_id": null,
+      "asset_id": "6b3087476744d51de747ac68",
       "horario_nobre": false,
       "ordem_serie": null,
       "status": "pendente",
@@ -1817,7 +1817,7 @@
     {
       "id": "seg28-M8",
       "video": "videos/seg28-M8.mp4",
-      "asset_id": null,
+      "asset_id": "6b3087488612112007fe1927",
       "horario_nobre": false,
       "ordem_serie": null,
       "status": "pendente",
