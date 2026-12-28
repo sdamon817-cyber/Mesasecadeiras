@@ -1,0 +1,49 @@
+{
+ "semente": 1001,
+ "musica": "prettyjohn1-motivational-526517.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "Cinco grupos que ninguém te conta onde quem faz festa pede indicação.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/festa-infantil-rosa-mesas-montadas.jpg",
+   "texto": "1. Grupo das mães da escola.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-jardim-mesas-amarelo.jpg",
+   "texto": "2. Grupo de vendas do bairro.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "3. Grupo da igreja.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-decorado-azul-mesas-capas.jpg",
+   "texto": "4. Grupo de decoradoras da cidade.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-mesas-brancas-baloes-coracao.jpg",
+   "texto": "5. Comunidade do bairro no Facebook.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "Esteja onde o cliente pergunta.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}

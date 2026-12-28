@@ -1,0 +1,49 @@
+{
+ "semente": 1007,
+ "musica": "blesksound-american-football-633348.mp3",
+ "cenas": [
+  {
+   "foto": "banco-de-imagens/jogo-mesa-preta-4-cadeiras.jpg",
+   "texto": "Cinco coisas que ninguém te conta pra fazer na primeira semana alugando mesas.",
+   "destaque": 2,
+   "dur": 3.0
+  },
+  {
+   "foto": "banco-de-imagens/mesa-toalha-lilas-montada.jpg",
+   "texto": "1. Montar um jogo e tirar fotos.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/festa-quintal-grande-mesas-toalha-pink.jpg",
+   "texto": "2. Avisar vizinhos e família.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/jogo-mesa-cinza-4-cadeiras.jpg",
+   "texto": "3. Definir a lista de preços.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/salao-tijolo-mesas-toalha-branca-girassol.jpg",
+   "texto": "4. Deixar o contrato pronto.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/estoque-cadeiras-empilhadas-varanda-telhado.jpg",
+   "texto": "5. Separar onde guardar as peças.",
+   "destaque": 2,
+   "dur": 2.3
+  },
+  {
+   "foto": "banco-de-imagens/jogo-mesa-preta-4-cadeiras.jpg",
+   "texto": "Uma semana bem feita destrava o resto.",
+   "destaque": 2,
+   "cor": "verde",
+   "dur": 2.3
+  }
+ ]
+}
